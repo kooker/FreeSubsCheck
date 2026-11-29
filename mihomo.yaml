@@ -1,35 +1,7 @@
 proxies:
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: "\U0001F1ED\U0001F1F0HK_1|841KB/s"
-    port: 47396
-    reality-opts:
-      public-key: IjWYbHNrZb3UCQxsTJyekEOA3tHq42L6Jw3O8MmLYVQ
-      short-id: "fa514b83"
-    server: free.fugui.lol
-    skip-cert-verify: true
-    tls: true
-    type: vless
-    udp: true
-    uuid: ead3595f-4020-4e76-a3ec-c248e1a2f2f7
-    network: tcp
-    servername: swdist.apple.com
-  - client-fingerprint: chrome
-    grpc-opts:
-      grpc-service-name: mobile.api.Event
-    name: "\U0001F1F7\U0001F1FARU_1|1.8MB/s"
-    network: grpc
-    port: 443
-    server: 201.51.12.98
-    skip-cert-verify: true
-    tls: true
-    type: vless
-    udp: true
-    uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-    servername: vps3.nemnogogo.com
   - grpc-opts:
       grpc-service-name: mobile.api.Event
-    name: "\U0001F1F7\U0001F1FARU_2|1.6MB/s"
+    name: "\U0001F1F7\U0001F1FARU_1|808KB/s"
     network: grpc
     port: 443
     server: vps3.nemnogogo.com
@@ -39,37 +11,10 @@ proxies:
     udp: true
     uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
     servername: vps3.nemnogogo.com
-  - grpc-opts:
-      grpc-service-name: mobile.api.Event
-    name: "\U0001F1F7\U0001F1FARU_3|2.0MB/s"
-    network: grpc
-    port: 443
-    server: vps3.nemnogogo.com
-    skip-cert-verify: true
-    tls: true
-    type: vless
-    udp: true
-    uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-    servername: vps3.nemnogogo.com
-  - alpn:
-      - h2
-    client-fingerprint: edge
-    grpc-opts:
-      grpc-service-name: api.v1.StreamService
-    name: "\U0001F1F5\U0001F1F1PL_1|1.1MB/s"
-    network: grpc
-    port: 443
-    server: 85.208.86.68
-    skip-cert-verify: true
-    tls: true
-    type: vless
-    udp: true
-    uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-    servername: river-3-317.rtbcdn.ru
   - client-fingerprint: firefox
     grpc-opts:
       grpc-service-name: 204adda7e3da
-    name: "\U0001F1F3\U0001F1F1NL_1|602KB/s"
+    name: "\U0001F1F3\U0001F1F1NL_1|1.5MB/s"
     network: grpc
     port: 443
     reality-opts:
