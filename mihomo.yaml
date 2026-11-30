@@ -1,46 +1,62 @@
 proxies:
   - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: "\U0001F1EA\U0001F1EAEE_1|909KB/s"
-    port: 8443
-    reality-opts:
-      public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-      short-id: "8c5d1aac44870976"
-    server: 31.58.212.76
-    skip-cert-verify: true
-    tls: true
-    type: vless
-    udp: true
-    uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    network: tcp
-    servername: frames.larchstatic.com
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: "\U0001F1F3\U0001F1F1NL_1|554KB/s"
-    port: 443
-    reality-opts:
-      public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-      short-id: "92aee92130b46fe2"
-    server: 13.141.36.43
-    skip-cert-verify: true
-    tls: true
-    type: vless
-    udp: true
-    uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-    network: tcp
-    servername: 6bf329t.nl18.h1clayd.click
-  - grpc-opts:
+    encryption: none
+    grpc-opts:
       grpc-service-name: mobile.api.Event
-    name: "\U0001F1F7\U0001F1FARU_1|1.5MB/s"
+    name: "\U0001F1F7\U0001F1FARU_1|2.9MB/s"
     network: grpc
+    packet-encoding: xudp
     port: 443
     server: vps3.nemnogogo.com
-    skip-cert-verify: true
     tls: true
     type: vless
     udp: true
     uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+    xudp: true
     servername: vps3.nemnogogo.com
+  - name: "\U0001F1FA\U0001F1F8US_1|1.0MB/s"
+    port: 443
+    server: 172.64.69.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: "\U0001F1F0\U0001F1F7KR_1|3.8MB/s"
+    port: 1080
+    server: 59.11.209.162
+    skip-cert-verify: true
+    type: socks5
+    udp: true
+  - name: "\U0001F1EC\U0001F1E7GB_1|2.2MB/s"
+    port: 443
+    server: 212.102.63.31
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    auth_str: dongtaiwang.com
+    down: '55'
+    name: "\U0001F1EB\U0001F1F7FR_1|1.2MB/s"
+    obfs: ''
+    port: 36699
+    protocol: ''
+    server: 163.172.117.163
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    udp: true
+    up: '11'
+  - name: "\U0001F1EE\U0001F1F9IT_1|1.4MB/s"
+    password: JdFlrZhqHP
+    port: 1080
+    server: 69.16.157.244
+    skip-cert-verify: true
+    type: socks5
+    udp: true
+    username: ufCobhydz4Wd
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
