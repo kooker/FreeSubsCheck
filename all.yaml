@@ -1,53 +1,8 @@
 proxies:
-    - alpn:
-        - h2
-        - http/1.1
-      client-fingerprint: chrome
-      encryption: none
-      grpc-opts:
-        grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
-      name: "\U0001F1F1\U0001F1FBLV_1|689KB/s"
-      network: grpc
-      port: "443"
-      server: 194.156.117.6
-      servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
-      xudp: true
-    - name: "\U0001F1FA\U0001F1F8US_1|577KB/s"
-      port: 443
-      server: 172.64.69.89
+    - name: "\U0001F1F0\U0001F1F7KR_1|812KB/s"
+      password: ""
+      port: "1080"
+      server: 183.106.215.208
       skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1EA\U0001F1EAEE_1|1.3MB/s"
-      port: 8443
-      reality-opts:
-        public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-        short-id: 8c5d1aac44870976
-      server: 31.58.212.76
-      servername: frames.larchstatic.com
-      skip-cert-verify: true
-      sni: frames.larchstatic.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    - grpc-opts:
-        grpc-service-name: mobile.api.Event
-      name: "\U0001F1F7\U0001F1FARU_1|946KB/s"
-      network: grpc
-      port: 443
-      server: vps3.nemnogogo.com
-      servername: vps3.nemnogogo.com
-      skip-cert-verify: true
-      sni: vps3.nemnogogo.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+      type: socks5
+      username: ""
