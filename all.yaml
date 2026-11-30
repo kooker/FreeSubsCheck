@@ -1,111 +1,52 @@
 proxies:
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1F3\U0001F1F1NL_1|1.3MB/s"
-      network: tcp
+    - cipher: chacha20-ietf
+      country: "\U0001F1E6\U0001F1F1AL"
+      delay: 2402
+      name: "\U0001F1F3\U0001F1F1NL_1|846KB/s"
+      obfs: tls1.2_ticket_auth
+      password: dongtaiwang.com
+      port: 33336
+      protocol: auth_chain_a
+      server: 109.104.153.43
+      type: ssr
+    - fingerprint: ""
+      name: "\U0001F1ED\U0001F1F0HK_1|659KB/s"
+      password: 2902c46c8493
       port: "443"
-      reality-opts:
-        public-key: p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM
-        short-id: 92aee92130b46fe2
-      server: 13.141.36.43
-      servername: 6bf329t.nl18.h1clayd.click
-      tls: true
-      type: vless
+      server: ibsdsf.df6h451rh.xin
+      skip-cert-verify: true
+      sni: docs.microsoft.com
+      type: anytls
       udp: true
-      uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-      xudp: true
-    - down: ""
-      fingerprint: ""
-      name: "\U0001F1E9\U0001F1EADE_1|3.6MB/s"
-      obfs: ""
-      obfs-password: ""
-      password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-      port: "443"
-      server: 135.126.21.106
-      skip-cert-verify: true
-      sni: de1-balance.rezproffx.ru
-      type: hysteria2
-      up: ""
-    - down: ""
-      fingerprint: ""
-      name: "\U0001F1E9\U0001F1EADE_2|3.0MB/s"
-      obfs: ""
-      obfs-password: ""
-      password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-      port: "443"
-      server: 135.126.21.107
-      skip-cert-verify: true
-      sni: de2-balance.rezproffx.ru
-      type: hysteria2
-      up: ""
+      username: 2902c46c8493
     - alpn:
-        - h2
+        - http/1.1
       client-fingerprint: firefox
-      grpc-opts:
-        grpc-service-name: glush.de5.v1
-      name: "\U0001F1E9\U0001F1EADE_3|1.2MB/s"
-      network: grpc
+      encryption: none
+      name: "\U0001F1E9\U0001F1EADE_1|1.6MB/s"
+      network: ws
       port: "443"
-      server: cobblestone.merlano.monster
-      servername: cobblestone.merlano.monster
+      server: bookend.filnex.baby
+      servername: ferncrest.gerqix.online
       tls: true
       type: vless
       udp: true
       uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+      ws-opts:
+        headers:
+            Host: bookend.filnex.baby
+            User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/44.0.2403.157 Safari/537.36
+        path: /api/de1/stream
       xudp: true
-    - name: "\U0001F1F0\U0001F1F7KR_1|3.1MB/s"
-      password: ""
-      port: "1080"
-      server: 59.11.209.162
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1E9\U0001F1EADE_2|3.3MB/s"
+      obfs: ""
+      obfs-password: ""
+      password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+      port: "13337"
+      server: uk-tube-01.stre4m.net
       skip-cert-verify: true
-      type: socks5
-      username: ""
-    - name: "\U0001F1FA\U0001F1F8US_1|2.1MB/s"
-      password: l1tlrdx52v
-      port: "62000"
-      server: 66.253.2.69
-      skip-cert-verify: true
-      type: socks5
-      username: u_rb1dba2
-    - alpn:
-        - h2
-      client-fingerprint: firefox
-      grpc-opts:
-        grpc-service-name: mobile.api.Event
-      name: "\U0001F1F7\U0001F1FARU_1|2.7MB/s"
-      network: grpc
-      port: "443"
-      server: leviko-ru0640.shopingggg.ir
-      servername: vps3.nemnogogo.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-      xudp: true
-    - client-fingerprint: firefox
-      grpc-opts:
-        grpc-service-name: mobile.api.Event
-      name: "\U0001F1F7\U0001F1FARU_2|2.3MB/s"
-      network: grpc
-      port: "443"
-      server: 201.51.12.98
-      servername: vps3.nemnogogo.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-      xudp: true
-    - client-fingerprint: firefox
-      grpc-opts:
-        grpc-service-name: mobile.api.Event
-      name: "\U0001F1F7\U0001F1FARU_3|3.0MB/s"
-      network: grpc
-      port: "443"
-      server: 201.24.116.192
-      servername: vps3.nemnogogo.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-      xudp: true
+      sni: mother-earth.fyi
+      type: hysteria2
+      up: ""
