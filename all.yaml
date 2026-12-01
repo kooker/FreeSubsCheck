@@ -1,71 +1,145 @@
 proxies:
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_1|2.2MB/s"
-      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    - name: "\U0001F1E7\U0001F1EABE_1|1.2MB/s"
       port: 443
-      server: 47.254.128.109
-      skip-cert-verify: false
-      tls: false
-      type: ss
-      udp: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: "\U0001F1EA\U0001F1EAEE_1|2.2MB/s"
-      port: 8443
-      reality-opts:
-        public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-        short-id: 8c5d1aac44870976
-      server: 31.58.212.76
-      servername: frames.larchstatic.com
+      server: 146.70.123.98
       skip-cert-verify: true
-      sni: frames.larchstatic.com
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: "\U0001F1EE\U0001F1F9IT_1|878KB/s"
-      port: 8443
-      reality-opts:
-        public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
-        short-id: c41e35299956dfb4
-      server: 217.60.57.76
-      servername: glyphs.larchstatic.com
+    - name: "\U0001F1E9\U0001F1EADE_1|1.4MB/s"
+      password: None
+      port: 443
+      server: 149.36.50.1
       skip-cert-verify: true
-      sni: glyphs.larchstatic.com
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-    - grpc-opts:
-        grpc-service-name: mobile.api.Event
-      name: "\U0001F1F7\U0001F1FARU_1|1.9MB/s"
-      network: grpc
-      port: 443
-      server: vps3.nemnogogo.com
-      servername: vps3.nemnogogo.com
+    - name: "\U0001F1E9\U0001F1EADE_2|540KB/s"
+      port: 9002
+      server: 158.173.154.1
       skip-cert-verify: true
-      sni: vps3.nemnogogo.com
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_2|641KB/s"
-      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-      port: 443
-      server: 47.254.167.157
+    - name: "\U0001F1E9\U0001F1EADE_3|838KB/s"
+      password: None
+      port: 9002
+      server: 158.173.154.4
       skip-cert-verify: true
-      tls: false
-      type: ss
+      tls: true
+      type: http
       udp: true
-    - cipher: 2022-blake3-chacha20-poly1305
-      name: "\U0001F1E9\U0001F1EADE_3|2.7MB/s"
-      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-      port: 443
-      server: 47.254.170.95
+    - name: "\U0001F1E9\U0001F1EADE_4|597KB/s"
+      port: 9002
+      server: 158.173.154.5
       skip-cert-verify: true
-      tls: false
-      type: ss
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1EB\U0001F1F7FR_1|1.6MB/s"
+      port: 6103
+      server: 87.98.174.157
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1EC\U0001F1E7GB_1|1.6MB/s"
+      port: 443
+      server: 212.102.63.31
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1EE\U0001F1EAIE_1|682KB/s"
+      port: 443
+      server: 34.249.214.108
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1EE\U0001F1EAIE_2|973KB/s"
+      port: 443
+      server: 18.200.158.139
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_1|1.5MB/s"
+      port: 443
+      server: 149.36.51.129
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_2|820KB/s"
+      password: "null"
+      port: 9002
+      server: 84.17.47.148
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_3|985KB/s"
+      password: "null"
+      port: 9002
+      server: 84.17.47.125
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_4|1.0MB/s"
+      port: 9002
+      server: 84.17.47.125
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_5|1015KB/s"
+      password: "null"
+      port: 9002
+      server: 84.17.47.147
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_6|650KB/s"
+      password: None
+      port: 9002
+      server: 84.17.47.149
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_7|1.1MB/s"
+      password: None
+      port: 9002
+      server: 84.17.47.123
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_8|955KB/s"
+      password: None
+      port: 9002
+      server: 84.17.47.148
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_9|644KB/s"
+      port: 9002
+      server: 84.17.47.124
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1FA\U0001F1F8US_1|2.6MB/s"
+      port: 443
+      server: 172.64.69.89
+      skip-cert-verify: true
+      tls: true
+      type: http
       udp: true
