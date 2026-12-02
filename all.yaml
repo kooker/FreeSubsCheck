@@ -1,5 +1,5 @@
 proxies:
-    - name: "\U0001F1F7\U0001F1F4RO_1|1.4MB/s"
+    - name: "\U0001F1F7\U0001F1F4RO_1|1.6MB/s"
       password: "null"
       port: 9002
       server: 193.176.84.35
@@ -8,23 +8,7 @@ proxies:
       tls: true
       type: http
       username: "null"
-    - name: "\U0001F1F7\U0001F1F4RO_2|949KB/s"
-      password: "null"
-      port: 9002
-      server: 193.176.84.23
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: "null"
-    - name: "\U0001F1F7\U0001F1F4RO_3|2.1MB/s"
-      password: "null"
-      port: 9002
-      server: 193.176.84.31
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: "null"
-    - name: "\U0001F1F3\U0001F1F1NL_1|690KB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_1|1022KB/s"
       password: "null"
       port: 9002
       server: 84.17.47.147
@@ -33,16 +17,22 @@ proxies:
       tls: true
       type: http
       username: "null"
-    - name: "\U0001F1F3\U0001F1F1NL_2|2.1MB/s"
-      password: None
+    - name: "\U0001F1F7\U0001F1F4RO_2|2.1MB/s"
+      password: "null"
       port: 9002
-      server: 84.17.47.123
+      server: 193.176.84.27
       skip-cert-verify: true
       tls: true
       type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1EE\U0001F1EAIE_1|997KB/s"
+      username: "null"
+    - name: "\U0001F1F7\U0001F1F4RO_3|2.1MB/s"
+      port: 9002
+      server: 193.176.84.26
+      skip-cert-verify: true
+      sni: www.bing.com
+      tls: true
+      type: http
+    - name: "\U0001F1EE\U0001F1EAIE_1|930KB/s"
       port: 443
       server: 34.249.214.108
       skip-cert-verify: true
@@ -50,58 +40,14 @@ proxies:
       type: http
       udp: true
       x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_1|1.5MB/s"
-      password: "null"
-      port: 9002
-      server: 138.199.35.220
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: "null"
-    - name: "\U0001F1F3\U0001F1F1NL_3|1.5MB/s"
-      password: None
-      port: 9002
-      server: 84.17.47.149
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_2|1.3MB/s"
-      password: ""
-      port: 9002
-      server: 138.199.35.200
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1FA\U0001F1F8US_3|1.2MB/s"
-      password: "null"
-      port: 9002
-      server: 138.199.35.198
-      skip-cert-verify: true
-      sni: 138.199.35.198
-      tls: true
-      type: http
-      username: "null"
-    - name: "\U0001F1FA\U0001F1F8US_4|1.1MB/s"
-      password: "null"
-      port: 9002
-      server: 138.199.35.206
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: "null"
-    - name: "\U0001F1F7\U0001F1F4RO_4|917KB/s"
+    - name: "\U0001F1F7\U0001F1F4RO_4|1.6MB/s"
       port: 9002
       server: 193.176.84.19
       skip-cert-verify: true
       sni: www.bing.com
       tls: true
       type: http
-    - name: "\U0001F1FA\U0001F1F8US_5|1.9MB/s"
+    - name: "\U0001F1FA\U0001F1F8US_1|640KB/s"
       password: ""
       port: 443
       server: 149.88.21.129
@@ -111,7 +57,17 @@ proxies:
       udp: true
       username: ""
       x-toolall-mihomo: true
-    - name: "\U0001F1F3\U0001F1F1NL_4|784KB/s"
+    - name: "\U0001F1EA\U0001F1E8EC_1|916KB/s"
+      password: ""
+      port: 9443
+      server: 38.165.231.71
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: ""
+      x-toolall-mihomo: true
+    - name: "\U0001F1F3\U0001F1F1NL_2|1.6MB/s"
       password: "null"
       port: 9002
       server: 84.17.47.146
@@ -119,53 +75,183 @@ proxies:
       tls: true
       type: http
       username: "null"
-    - name: "\U0001F1F7\U0001F1F4RO_5|1.1MB/s"
-      port: 9002
-      server: 193.176.84.25
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - name: "\U0001F1F7\U0001F1F4RO_6|810KB/s"
-      port: 9002
-      server: 193.176.84.34
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - name: "\U0001F1F9\U0001F1EDTH_1|2.5MB/s"
+    - name: "\U0001F1F9\U0001F1EDTH_1|1.4MB/s"
       password: Ks4Iab43
       port: 42000
       server: 82.47.152.151
       type: socks5
       username: userLjVB
-    - name: "\U0001F1F7\U0001F1F4RO_7|565KB/s"
-      port: 9002
-      server: 193.176.84.31
-      skip-cert-verify: true
-      sni: www.bing.com
-      tls: true
-      type: http
-    - name: "\U0001F1FA\U0001F1F8US_6|773KB/s"
-      password: ""
-      port: 9002
-      server: 138.199.35.212
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: ""
-      x-toolall-mihomo: true
-    - name: "\U0001F1F9\U0001F1EDTH_2|1.6MB/s"
+    - name: "\U0001F1F9\U0001F1EDTH_2|2.1MB/s"
       password: fAgE2jqK
       port: 42000
       server: 151.246.108.69
       type: socks5
       username: h87527jJ
-    - name: "\U0001F1FA\U0001F1F8US_7|1.0MB/s"
-      password: "null"
-      port: 9002
-      server: 138.199.35.219
-      skip-cert-verify: true
-      sni: 138.199.35.219
+    - name: "\U0001F1F2\U0001F1FDMX_1|760KB/s"
+      password: sZnD8GTz
+      port: 42000
+      server: 144.225.47.68
+      type: socks5
+      username: DJy1T0dt
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1EE\U0001F1F9IT_1|541KB/s"
+      network: tcp
+      port: "8443"
+      reality-opts:
+        public-key: 17-fqcIIoH1zjdxdokN-V7uOGx4aHzggiApZKyLXqQM
+        short-id: c41e35299956dfb4
+      server: 217.60.57.76
+      servername: glyphs.larchstatic.com
       tls: true
-      type: http
-      username: "null"
+      type: vless
+      udp: true
+      uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+      xudp: true
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1NL_3|1.7MB/s"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
+        short-id: db04ce8bdb8900f1
+      server: 185.134.203.106
+      servername: 1.3.3.7
+      tls: true
+      type: vless
+      udp: true
+      uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
+      xudp: true
+    - client-fingerprint: firefox
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1FA\U0001F1F8US_2|554KB/s"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w
+        short-id: 449f801b009f33f4
+      server: 83.141.73.90
+      servername: e293c7t.us6.h1clayd.click
+      tls: true
+      type: vless
+      udp: true
+      uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+      xudp: true
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1ED\U0001F1F0HK_1|6.7MB/s"
+      network: ws
+      port: 16622
+      server: m.cnmjin.net
+      skip-cert-verify: false
+      tls: false
+      type: vmess
+      udp: true
+      uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+      ws-opts:
+        headers:
+            Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
+        path: /
+      xudp: true
+    - name: "\U0001F1FA\U0001F1F8US_3|1.5MB/s"
+      password: l1tlrdx52v
+      port: "62000"
+      server: 66.253.2.69
+      skip-cert-verify: true
+      type: socks5
+      username: u_rb1dba2
+    - name: "\U0001F1EE\U0001F1F9IT_2|2.2MB/s"
+      password: JdFlrZhqHP
+      port: "1080"
+      server: 69.16.157.244
+      skip-cert-verify: true
+      type: socks5
+      username: ufCobhydz4Wd
+    - name: "\U0001F1F0\U0001F1F7KR_1|4.8MB/s"
+      password: ""
+      port: "1080"
+      server: 59.11.209.162
+      skip-cert-verify: true
+      type: socks5
+      username: ""
+    - cipher: 2022-blake3-chacha20-poly1305
+      name: "\U0001F1E9\U0001F1EADE_1|575KB/s"
+      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+      port: "443"
+      server: 47.254.171.1
+      type: ss
+      udp: true
+    - fingerprint: ""
+      name: "\U0001F1F9\U0001F1FCTW_1|1.7MB/s"
+      password: 0324fbc29561
+      port: "443"
+      server: mfjh645drfj1dr6j5.df6h451rh.xin
+      skip-cert-verify: true
+      sni: px.ads.linkedin.com
+      type: anytls
+      udp: true
+      username: 0324fbc29561
+    - fingerprint: ""
+      name: "\U0001F1ED\U0001F1F0HK_2|1.8MB/s"
+      password: 0324fbc29561
+      port: "443"
+      server: 5641sdds.df6h451rh.xin
+      skip-cert-verify: true
+      sni: images.ctfassets.net
+      type: anytls
+      udp: true
+      username: 0324fbc29561
+    - name: "\U0001F1F9\U0001F1EDTH_3|1.8MB/s"
+      password: ao3W5ZML
+      port: "42000"
+      server: 168.222.8.4
+      skip-cert-verify: true
+      type: socks5
+      username: JPjarpW3
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F3\U0001F1F1NL_4|1.4MB/s"
+      network: xhttp
+      port: "443"
+      server: 201.34.142.108
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+      xhttp-opts:
+        mode: auto
+        path: /assets/nlrelay01/
+      xudp: true
+    - name: "\U0001F1EE\U0001F1E9ID_1|1.8MB/s"
+      password: APJ7RmY9
+      port: "62000"
+      server: 202.155.99.212
+      skip-cert-verify: true
+      type: socks5
+      username: gebHTLF6
+    - fingerprint: ""
+      name: "\U0001F1FA\U0001F1F8US_4|1005KB/s"
+      password: 0324fbc29561
+      port: "443"
+      server: sdf65h46wr.df6h451rh.xin
+      skip-cert-verify: true
+      sni: images.ctfassets.net
+      type: anytls
+      udp: true
+      username: 0324fbc29561
+    - name: "\U0001F1F2\U0001F1FDMX_2|770KB/s"
+      password: KsPAxZGn
+      port: "42000"
+      server: 94.194.166.52
+      skip-cert-verify: true
+      type: socks5
+      username: userLRgK
+    - name: "\U0001F1F9\U0001F1EDTH_4|1.2MB/s"
+      password: mpbK00Pl
+      port: "42000"
+      server: 192.204.15.138
+      skip-cert-verify: true
+      type: socks5
+      username: X3s3JteD
