@@ -1,11 +1,21 @@
 proxies:
-  - name: "\U0001F1FA\U0001F1F8US_1|1.4MB/s"
-    port: 443
-    server: 172.64.69.89
-    skip-cert-verify: true
-    tls: true
-    type: http
+  - alterId: 0
+    cipher: auto
+    name: "\U0001F1ED\U0001F1F0HK_1|1.2MB/s"
+    network: ws
+    port: 16632
+    server: b3z1a.xiaoyan.io
+    skip-cert-verify: false
+    tls: false
+    type: vmess
     udp: true
+    uuid: 40c97604-fae8-42cb-9c65-032432047f87
+    ws-opts:
+      headers:
+        Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+      path: /
+    xudp: true
+    servername: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
