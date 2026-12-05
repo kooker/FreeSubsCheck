@@ -1,27 +1,21 @@
 proxies:
-  - alpn:
-      - h2
-    client-fingerprint: chrome
-    name: "\U0001F1F7\U0001F1FARU_1|640KB/s"
+  - client-fingerprint: ios
+    name: "\U0001F1F3\U0001F1F1NL_1|861KB/s"
     network: xhttp
     port: 443
-    server: ru1.meowcat.me
+    reality-opts:
+      public-key: dtO7khFLUkpFDQOtNzo4Th4hJKLoPSY2VtD_9k4Hgiw
+      short-id: "7b2b1a14a6e0630d"
+    server: 13.141.36.136
     tls: true
     type: vless
     udp: true
-    uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
     xhttp-opts:
-      host: ru1.meowcat.me
       mode: auto
-      path: /3d1dff6cb6b2
-    servername: ru1.meowcat.me
-  - name: "\U0001F1E7\U0001F1EABE_1|643KB/s"
-    port: 443
-    server: 146.70.123.98
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
+      path: /0616f2d729aa
+    xudp: true
+    servername: fc82dfx.nl8.h1clayd.click
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
