@@ -1,35 +1,35 @@
 proxies:
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1EB\U0001F1EEFI_1|1.3MB/s"
-    obfs: ''
-    obfs-password: ''
-    password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1F3\U0001F1F1NL_1|601KB/s"
+    network: xhttp
     port: 443
-    server: 138.124.241.81
-    skip-cert-verify: false
-    sni: media.embrofree.org
-    type: hysteria2
-    up: ''
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1E9\U0001F1EADE_1|537KB/s"
-    obfs: ''
-    obfs-password: ''
-    password: 96c05d38-f509-4968-8970-4a11918983ec
-    port: 443
-    server: 177.3.221.167
-    skip-cert-verify: false
-    sni: de-reserv.alderfield.apruxdomain.xyz
-    type: hysteria2
-    up: ''
-  - name: "\U0001F1F3\U0001F1F1NL_1|615KB/s"
-    port: 443
-    server: 149.36.51.129
-    skip-cert-verify: true
+    server: 201.34.142.108
     tls: true
-    type: http
+    type: vless
     udp: true
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    xhttp-opts:
+      mode: auto
+      path: /assets/nlrelay01/
+    xudp: true
+  - client-fingerprint: edge
+    encryption: none
+    grpc-opts:
+      grpc-service-name: 99f2107b03f8
+    name: "\U0001F1FA\U0001F1F8US_1|594KB/s"
+    network: grpc
+    port: 443
+    reality-opts:
+      public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+      short-id: "bd8f712209a9c283"
+    server: 153.56.230.6
+    tls: true
+    type: vless
+    udp: true
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    xudp: true
+    servername: 0592efg.us8.h1clayd.click
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
