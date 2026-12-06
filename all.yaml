@@ -1,15 +1,33 @@
 proxies:
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_1|719KB/s"
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1EB\U0001F1EEFI_1|1.3MB/s"
+      obfs: ""
+      obfs-password: ""
+      password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
       port: 443
-      reality-opts:
-        public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-      server: 104.224.47.81
-      servername: crops-video.download
+      server: 138.124.241.81
       skip-cert-verify: false
-      sni: crops-video.download
+      sni: media.embrofree.org
+      tls: false
+      type: hysteria2
+      up: ""
+    - down: ""
+      fingerprint: ""
+      name: "\U0001F1E9\U0001F1EADE_1|537KB/s"
+      obfs: ""
+      obfs-password: ""
+      password: 96c05d38-f509-4968-8970-4a11918983ec
+      port: 443
+      server: 177.3.221.167
+      skip-cert-verify: false
+      sni: de-reserv.alderfield.apruxdomain.xyz
+      type: hysteria2
+      up: ""
+    - name: "\U0001F1F3\U0001F1F1NL_1|615KB/s"
+      port: 443
+      server: 149.36.51.129
+      skip-cert-verify: true
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: 3fca127d-f515-4afe-8742-32478fc784e4
