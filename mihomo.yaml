@@ -1,105 +1,86 @@
 proxies:
-  - name: "\U0001F1F9\U0001F1FCTW_1|2.9MB/s"
-    password: exaxgqkKkd0TAMrCxeonWg==
-    port: 1443
-    server: twmoon1-cdn-route.couldflare-cdn.com
-    skip-cert-verify: false
-    tls: true
-    type: http
-    username: mrwdfNTD8M79LCukCieldrqZWqs=
-    sni: twmoon1-cdn-route.couldflare-cdn.com
-  - name: "\U0001F1F9\U0001F1EDTH_1|1.5MB/s"
+  - name: "\U0001F1F9\U0001F1EDTH_1|1015KB/s"
     password: VAwyJQX0iKMJiyCw5UVK9wGH
     port: 42000
     server: 103.14.164.30
     skip-cert-verify: false
     type: socks5
     username: route164JIa2CBPxfy
-  - name: "\U0001F1F9\U0001F1EDTH_2|2.6MB/s"
+  - name: "\U0001F1F9\U0001F1EDTH_2|870KB/s"
     password: VAwyJQX0iKMJiyCw5UVK9wGH
     port: 42000
     server: 103.14.164.202
     skip-cert-verify: false
     type: socks5
     username: route164JIa2CBPxfy
+  - auth: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+    name: "\U0001F1F3\U0001F1F1NL_1|2.3MB/s"
+    password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+    port: 14443
+    server: nl.angelinavpn.com
+    skip-cert-verify: true
+    sni: top8hs.online
+    type: hysteria2
+    udp: true
   - client-fingerprint: firefox
     grpc-opts:
-      grpc-service-name: c93d46252fef
-    name: "\U0001F1F5\U0001F1F1PL_1|819KB/s"
+      grpc-service-name: grpc
+    name: ❓Other_1|844KB/s
     network: grpc
+    packet-encoding: xudp
     port: 443
     reality-opts:
-      public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
-      short-id: "5a315c38f545398e"
-    server: 4f008dg.pl9.nodegate.club
-    skip-cert-verify: false
+      public-key: bjwQx4aCvT8GP033WBFfZbjoABl4mTi5J9hIZS9lV0I
+      short-id: "3275d5c8bbc36d9a"
+    server: 177.3.219.101
     tls: true
     type: vless
     udp: true
-    uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-    servername: 4f008dg.pl9.nodegate.club
+    uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+    xudp: true
+    servername: 177-3-219-101.sslip.io
   - alpn:
       - h2
     client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1F3\U0001F1F1NL_1|765KB/s"
-    network: xhttp
-    port: 443
-    server: 196.240.4.23
-    tls: true
-    type: vless
-    udp: true
-    uuid: 0a6d793d-c0a7-4085-ab1e-7a8273c6516e
-    xhttp-opts:
-      mode: auto
-      path: /
-    xudp: true
-    servername: 0a6d793d.ferrin.uk
-  - name: "\U0001F1F3\U0001F1F1NL_2|1.3MB/s"
-    password: ''
-    port: 1080
-    server: 5.255.113.177
-    skip-cert-verify: true
-    type: socks5
-    username: ''
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1F7\U0001F1FARU_1|1.4MB/s"
-    obfs: ''
-    obfs-password: ''
-    password: 41edb44c8e
-    port: 11592
-    server: 103.88.243.142
-    skip-cert-verify: true
-    sni: srv-17e124.21freedom.net
-    type: hysteria2
-    up: ''
-  - fingerprint: ''
-    name: "\U0001F1EC\U0001F1E7GB_1|578KB/s"
-    password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-    port: 443
-    server: gb002.fjolskylduoryggisverndar.com
-    skip-cert-verify: false
-    sni: gb002.fjolskylduoryggisverndar.com
-    type: anytls
-    udp: true
-    username: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-  - client-fingerprint: firefox
+    encryption: mlkem768x25519plus.native.0rtt.7y4BE0w38Hkqp-CvBHexzNfRG_p_IJuepY96jCHgYhg
     grpc-opts:
-      grpc-service-name: c93d46252fef
-    name: "\U0001F1F5\U0001F1F1PL_2|808KB/s"
+      grpc-service-name: syncae60ad36af601694e92bafad
+    name: "\U0001F1EB\U0001F1EEFI_1|800KB/s"
     network: grpc
     port: 443
-    reality-opts:
-      public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
-      short-id: "5a315c38f545398e"
-    server: 4f008dg.pl9.nodegate.club
-    skip-cert-verify: false
+    server: 5.222.59.141
     tls: true
     type: vless
     udp: true
-    uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-    servername: 4f008dg.pl9.nodegate.club
+    uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
+    xudp: true
+    servername: forall.proasist.cl
+  - alterId: '0'
+    cipher: auto
+    name: "\U0001F1EF\U0001F1F5JP_1|1.4MB/s"
+    network: tcp
+    port: 443
+    server: 116.206.92.180
+    skip-cert-verify: false
+    tls: false
+    type: vmess
+    udp: true
+    uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+    xudp: true
+  - client-fingerprint: firefox
+    name: "\U0001F1EA\U0001F1EAEE_1|656KB/s"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
+      short-id: "8bb8b79f1b956c75"
+    server: 13.141.36.164
+    tls: true
+    type: vless
+    udp: true
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    xudp: true
+    servername: ea3933t.fi1.h1clayd.click
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
