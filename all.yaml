@@ -1,251 +1,169 @@
 proxies:
-    - name: "\U0001F1EC\U0001F1E7GB_1|1.1MB/s"
-      password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-      port: 443
-      server: gb002.fjolskylduoryggisverndar.com
+    - fingerprint: ""
+      name: "\U0001F1ED\U0001F1F0HK_1|603KB/s"
+      password: 0324fbc29561
+      port: "443"
+      server: 5641sdds.df6h451rh.xin
       skip-cert-verify: true
-      sni: gb002.fjolskylduoryggisverndar.com
+      sni: images.ctfassets.net
       type: anytls
       udp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1F7\U0001F1FARU_1|781KB/s"
-      network: xhttp
-      port: 443
-      server: ru1.meowcat.me
-      servername: ru1.meowcat.me
-      tls: true
-      type: vless
-      udp: true
-      uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-      xhttp-opts:
-        path: /3d1dff6cb6b2
-      xudp: true
-    - alpn:
-        - h2
-      client-fingerprint: chrome
-      encryption: mlkem768x25519plus.native.0rtt.KvDQvV77EvQhx1fn15OR7zIM7WC4npPojZJv4HRjJQo
-      name: "\U0001F1E9\U0001F1EADE_1|1.2MB/s"
-      network: xhttp
-      port: 2083
-      server: doi.org
-      servername: fnxteam1.hafezsportclub.ir
-      tls: true
-      type: vless
-      udp: true
-      uuid: f536315a-16db-445b-ae94-a1f7617f1d6e
-      xhttp-opts:
-        host: xlssx.hafezsportclub.ir
-        mode: auto
-        path: /sslss
-      xudp: true
-    - name: "\U0001F1FA\U0001F1F8US_1|1.3MB/s"
-      port: 443
-      server: 172.64.68.89
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - name: "\U0001F1FA\U0001F1F8US_2|627KB/s"
-      port: 443
-      server: 68.235.56.51
-      skip-cert-verify: true
-      tls: true
-      type: http
-    - alpn:
-        - h2
-      client-fingerprint: firefox
-      name: "\U0001F1F3\U0001F1F1NL_1|1.0MB/s"
-      network: xhttp
-      port: 443
-      server: 196.240.4.22
-      servername: 4c922a45.ferrin.uk
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
-      xhttp-opts:
-        mode: auto
-        path: /
-    - client-fingerprint: chrome
-      name: "\U0001F1F3\U0001F1F1NL_2|1.3MB/s"
-      network: xhttp
-      port: 443
-      server: 201.34.142.108
-      tls: true
-      type: vless
-      udp: true
-      uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-      xhttp-opts:
-        mode: auto
-        path: /assets/nlrelay01/
-    - auth: 41edb44c8e
-      name: "\U0001F1F7\U0001F1FARU_2|2.6MB/s"
-      password: 41edb44c8e
-      port: 11592
-      server: 103.88.243.142
-      skip-cert-verify: true
-      sni: srv-17e124.21freedom.net
-      tls: false
-      type: hysteria2
-    - alpn:
-        - h2
-      client-fingerprint: chrome
-      name: "\U0001F1F7\U0001F1FARU_3|941KB/s"
-      network: xhttp
-      port: 443
-      server: 48.102.213.255
-      servername: ru1.meowcat.me
-      tls: true
-      type: vless
-      udp: true
-      uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-      xhttp-opts:
-        host: ru1.meowcat.me
-        mode: auto
-        path: /3d1dff6cb6b2
-    - name: "\U0001F1E7\U0001F1EABE_1|1.8MB/s"
-      port: 443
+      username: 0324fbc29561
+    - name: "\U0001F1E7\U0001F1EABE_1|821KB/s"
+      password: ""
+      port: "443"
       server: 146.70.123.98
       skip-cert-verify: true
       tls: true
       type: http
-      udp: true
-    - name: "\U0001F1E9\U0001F1EADE_2|1.3MB/s"
-      password: None
-      port: 443
-      server: 149.36.50.1
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_1|1.2MB/s"
+      password: ""
+      port: "9002"
+      server: 158.173.154.1
       skip-cert-verify: true
       tls: true
       type: http
-      udp: true
-    - name: "\U0001F1E9\U0001F1EADE_3|1.4MB/s"
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_2|1.5MB/s"
       password: None
-      port: 9002
+      port: "9002"
       server: 158.173.154.4
       skip-cert-verify: true
       tls: true
       type: http
-      udp: true
-    - name: "\U0001F1E9\U0001F1EADE_4|1020KB/s"
-      port: 9002
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_3|1.4MB/s"
+      password: ""
+      port: "9002"
       server: 158.173.154.5
       skip-cert-verify: true
       tls: true
       type: http
-      udp: true
-    - name: "\U0001F1EC\U0001F1E7GB_2|1.5MB/s"
-      port: 443
-      server: 212.102.63.31
+      username: ""
+    - name: "\U0001F1EB\U0001F1F7FR_1|1.8MB/s"
+      password: ""
+      port: "6103"
+      server: 87.98.174.157
       skip-cert-verify: true
       tls: true
       type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_3|1.3MB/s"
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_1|1.4MB/s"
+      password: ""
+      port: "443"
+      server: 149.36.51.129
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_2|1.5MB/s"
       password: "null"
-      port: 9002
+      port: "9002"
       server: 84.17.47.148
       skip-cert-verify: true
       tls: true
       type: http
-      udp: true
       username: "null"
-    - name: "\U0001F1F3\U0001F1F1NL_4|1.4MB/s"
-      port: 9002
-      server: 84.17.47.125
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_5|665KB/s"
-      password: "null"
-      port: 9002
-      server: 84.17.47.147
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-      username: "null"
-    - name: "\U0001F1F3\U0001F1F1NL_6|517KB/s"
-      password: None
-      port: 9002
-      server: 84.17.47.149
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_7|575KB/s"
-      password: None
-      port: 9002
-      server: 84.17.47.123
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_8|1.2MB/s"
-      password: None
-      port: 9002
-      server: 84.17.47.148
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_9|1.7MB/s"
-      port: 9002
+    - name: "\U0001F1F3\U0001F1F1NL_3|672KB/s"
+      password: ""
+      port: "9002"
       server: 84.17.47.124
       skip-cert-verify: true
       tls: true
       type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_1|1.6MB/s"
-      password: None
-      port: 9002
-      server: 193.176.84.24
+      username: ""
+    - name: "\U0001F1F9\U0001F1EDTH_1|2.3MB/s"
+      password: VAwyJQX0iKMJiyCw5UVK9wGH
+      port: "42000"
+      server: 103.14.164.30
+      skip-cert-verify: true
+      type: socks5
+      username: route164JIa2CBPxfy
+    - name: "\U0001F1F9\U0001F1EDTH_2|989KB/s"
+      password: VAwyJQX0iKMJiyCw5UVK9wGH
+      port: "42000"
+      server: 103.14.164.202
+      skip-cert-verify: true
+      type: socks5
+      username: route164JIa2CBPxfy
+    - name: "\U0001F1F3\U0001F1F1NL_4|1.2MB/s"
+      password: "null"
+      port: "443"
+      server: 185.140.209.235
       skip-cert-verify: true
       tls: true
       type: http
-      udp: true
-    - client-fingerprint: edge
-      encryption: none
-      grpc-opts:
-        grpc-service-name: 99f2107b03f8
-      name: "\U0001F1FA\U0001F1F8US_3|802KB/s"
-      network: grpc
-      port: "443"
-      reality-opts:
-        public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-        short-id: bd8f712209a9c283
-      server: 153.56.230.6
-      servername: 0592efg.us8.h1clayd.click
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_5|1.3MB/s"
+      password: ""
+      port: "9002"
+      server: 84.17.47.149
+      skip-cert-verify: true
       tls: true
-      type: vless
-      udp: true
-      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-      xudp: true
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: "\U0001F1EB\U0001F1F7FR_1|2.3MB/s"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-        short-id: ""
-      server: nl-ams-ovh-03.kolhoz.fuck-rkn.xyz
-      servername: crops-video.download
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_6|1.6MB/s"
+      password: "null"
+      port: "9002"
+      server: 84.17.47.124
+      skip-cert-verify: true
       tls: true
-      type: vless
-      udp: true
-      uuid: 3fca127d-f515-4afe-8742-32478fc784e4
-      xudp: true
-    - client-fingerprint: firefox
-      name: "\U0001F1EA\U0001F1EAEE_1|1.6MB/s"
-      network: tcp
+      type: http
+      username: "null"
+    - name: "\U0001F1EC\U0001F1E7GB_1|1.7MB/s"
+      password: ""
       port: "443"
-      reality-opts:
-        public-key: WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY
-        short-id: 8bb8b79f1b956c75
-      server: 13.141.36.164
-      servername: ea3933t.fi1.h1clayd.click
+      server: 37.120.233.18
+      skip-cert-verify: true
       tls: true
-      type: vless
-      udp: true
-      uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-      xudp: true
+      type: http
+      username: ""
+    - name: "\U0001F1EC\U0001F1E7GB_2|1.2MB/s"
+      password: ""
+      port: "443"
+      server: 212.102.63.61
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_4|1.5MB/s"
+      password: None
+      port: "443"
+      server: 149.36.50.1
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1EC\U0001F1E7GB_3|1.2MB/s"
+      password: ""
+      port: "443"
+      server: 212.102.63.31
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_7|1.7MB/s"
+      password: "null"
+      port: "9002"
+      server: 84.17.47.125
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_8|722KB/s"
+      password: "null"
+      port: "9002"
+      server: 84.17.47.147
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_9|554KB/s"
+      password: None
+      port: "9002"
+      server: 84.17.47.123
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
