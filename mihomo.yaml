@@ -1,110 +1,30 @@
 proxies:
-  - cipher: 2022-blake3-chacha20-poly1305
-    name: "\U0001F1E9\U0001F1EADE_1|1.0MB/s"
-    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-    port: 443
-    server: 15.236.39.0
-    type: ss
-    udp: true
-  - client-fingerprint: firefox
-    encryption: none
-    name: "\U0001F1F3\U0001F1F1NL_1|1.1MB/s"
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: "e1fe01eaac657173"
-    server: 13.141.51.162
-    tls: true
-    type: vless
-    udp: true
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    xudp: true
-    servername: 55661dt.nl9.hopnode.icu
-  - client-fingerprint: chrome
-    name: "\U0001F1F3\U0001F1F1NL_2|2.0MB/s"
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: "e1fe01eaac657173"
-    server: 164.5.225.125
-    tls: true
-    type: vless
-    udp: true
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    xudp: true
-    servername: 55661dt.nl9.hopnode.icu
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1F3\U0001F1F1NL_3|1.4MB/s"
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: "e1fe01eaac657173"
-    server: 164.5.225.144
-    tls: true
-    type: vless
-    udp: true
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    xudp: true
-    servername: 55661dt.nl9.hopnode.icu
   - alpn:
       - h2
-    client-fingerprint: chrome
-    encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
-    fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
-    name: "\U0001F1F8\U0001F1EASE_1|1.8MB/s"
-    network: xhttp
+    client-fingerprint: firefox
+    encryption: none
+    grpc-opts:
+      grpc-service-name: mobile.api.Event
+    name: "\U0001F1ED\U0001F1F7HR_1|578KB/s"
+    network: grpc
     port: 443
-    server: url.valuenethealth.ir
+    server: 45.95.169.31
     tls: true
     type: vless
     udp: true
-    uuid: e2503076-9efb-dc26-58ab-015174650b25
-    xhttp-opts:
-      host: zormqavel.global.ssl.fastly.net
-      mode: auto
-      path: /
-      reuse-settings:
-        c-max-reuse-times: '0'
-        h-keep-alive-period: 5
-        h-max-request-times: 300-600
-        h-max-reusable-secs: 180-300
-        max-concurrency: 2-4
-        max-connections: '0'
-      x-padding-bytes: 32-256
+    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
     xudp: true
-    servername: sni.valuenethealth.ir
-  - client-fingerprint: firefox
-    name: "\U0001F1F3\U0001F1F1NL_4|597KB/s"
+    servername: cloud-3ijg.sagereef.org
+  - fingerprint: ''
+    name: "\U0001F1FA\U0001F1F8US_1|767KB/s"
+    password: 0324fbc29561
     port: 443
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: "e1fe01eaac657173"
-    server: 13.141.51.162
-    skip-cert-verify: false
-    tls: true
-    type: vless
+    server: sdf65h46wr.df6h451rh.xin
+    skip-cert-verify: true
+    sni: sdf65h46wr.df6h451rh.xin
+    type: anytls
     udp: true
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    network: tcp
-    servername: 55661dt.nl9.hopnode.icu
-  - client-fingerprint: firefox
-    name: "\U0001F1F1\U0001F1F9LT_1|1.8MB/s"
-    port: 443
-    reality-opts:
-      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-      short-id: "0b7a02ad3ef5b4e3"
-    server: bdc5a0t.lt3.h1clayd.click
-    skip-cert-verify: false
-    tls: true
-    type: vless
-    udp: true
-    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-    network: tcp
-    servername: bdc5a0t.lt3.h1clayd.click
+    username: 0324fbc29561
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
