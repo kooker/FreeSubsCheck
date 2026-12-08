@@ -1,66 +1,107 @@
 proxies:
-    - fingerprint: ""
-      name: "\U0001F1ED\U0001F1F0HK_1|1009KB/s"
-      password: 0324fbc29561
+    - cipher: 2022-blake3-chacha20-poly1305
+      name: "\U0001F1E9\U0001F1EADE_1|1.0MB/s"
+      password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
       port: "443"
-      server: 5641sdds.df6h451rh.xin
-      skip-cert-verify: true
-      sni: images.ctfassets.net
-      type: anytls
+      server: 15.236.39.0
+      type: ss
       udp: true
-      username: 0324fbc29561
+    - client-fingerprint: firefox
+      encryption: none
+      name: "\U0001F1F3\U0001F1F1NL_1|1.1MB/s"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+        short-id: e1fe01eaac657173
+      server: 13.141.51.162
+      servername: 55661dt.nl9.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+      xudp: true
+    - client-fingerprint: chrome
+      name: "\U0001F1F3\U0001F1F1NL_2|2.0MB/s"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+        short-id: e1fe01eaac657173
+      server: 164.5.225.125
+      servername: 55661dt.nl9.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+      xudp: true
     - client-fingerprint: chrome
       encryption: none
-      name: "\U0001F1F3\U0001F1F1NL_1|694KB/s"
+      name: "\U0001F1F3\U0001F1F1NL_3|1.4MB/s"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+        short-id: e1fe01eaac657173
+      server: 164.5.225.144
+      servername: 55661dt.nl9.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+      xudp: true
+    - alpn:
+        - h2
+      client-fingerprint: chrome
+      encryption: mlkem768x25519plus.native.0rtt.JJ1WhvZSTgPblFIAsvp9dC1t0xUK7xY_x1-ipkU7dnI
+      fingerprint: CD6E838B9BFE31CAB8B3D5C858B0D6223FE84ECE236C1FDB281BE93C302E1E6E
+      name: "\U0001F1F8\U0001F1EASE_1|1.8MB/s"
       network: xhttp
       port: "443"
-      server: 201.34.142.108
-      servername: 201.34.142.108
+      server: url.valuenethealth.ir
+      servername: sni.valuenethealth.ir
       tls: true
       type: vless
       udp: true
-      uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+      uuid: e2503076-9efb-dc26-58ab-015174650b25
       xhttp-opts:
+        host: zormqavel.global.ssl.fastly.net
         mode: auto
-        path: /assets/nlrelay01/
+        path: /
+        reuse-settings:
+            c-max-reuse-times: "0"
+            h-keep-alive-period: 5
+            h-max-request-times: 300-600
+            h-max-reusable-secs: 180-300
+            max-concurrency: 2-4
+            max-connections: "0"
+        x-padding-bytes: 32-256
       xudp: true
-    - client-fingerprint: chrome
-      encryption: none
-      flow: xtls-rprx-vision
-      name: "\U0001F1E9\U0001F1EADE_1|691KB/s"
-      network: tcp
-      port: "8443"
+    - client-fingerprint: firefox
+      name: "\U0001F1F3\U0001F1F1NL_4|597KB/s"
+      port: 443
       reality-opts:
-        public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
-        short-id: 05f38d9594e5b99b
-      server: n-eu-kdcs.cedarloopsync.com
-      servername: n-eu-kdcs.cedarloopsync.com
+        public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+        short-id: e1fe01eaac657173
+      server: 13.141.51.162
+      servername: 55661dt.nl9.hopnode.icu
+      skip-cert-verify: false
+      sni: 55661dt.nl9.hopnode.icu
       tls: true
       type: vless
       udp: true
-      uuid: 88896e1e-f57f-4756-8b8c-03c957c52638
-      xudp: true
-    - down: ""
-      fingerprint: ""
-      name: "\U0001F1FA\U0001F1F8US_1|2.0MB/s"
-      obfs: ""
-      obfs-password: ""
-      password: ed27e986-9002-4e0a-aa2a-4e278afa4ebc
-      port: "443"
-      server: 84.32.54.215
+      uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    - client-fingerprint: firefox
+      name: "\U0001F1F1\U0001F1F9LT_1|1.8MB/s"
+      port: 443
+      reality-opts:
+        public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+        short-id: 0b7a02ad3ef5b4e3
+      server: bdc5a0t.lt3.h1clayd.click
+      servername: bdc5a0t.lt3.h1clayd.click
       skip-cert-verify: false
-      sni: hy-us-102-154.w-mebel.pro
-      type: hysteria2
-      up: ""
-    - down: ""
-      fingerprint: ""
-      name: "\U0001F1F3\U0001F1F1NL_2|702KB/s"
-      obfs: ""
-      obfs-password: ""
-      password: a4b069f8-c87a-424a-a196-46743963f06c
-      port: "443"
-      server: big2.cf-data-sync.ru
-      skip-cert-verify: true
-      sni: big2.cf-data-sync.ru
-      type: hysteria2
-      up: ""
+      sni: bdc5a0t.lt3.h1clayd.click
+      tls: true
+      type: vless
+      udp: true
+      uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
