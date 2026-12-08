@@ -1,27 +1,11 @@
 proxies:
-  - alpn:
-      - h2
-    client-fingerprint: firefox
-    encryption: none
-    grpc-opts:
-      grpc-service-name: mobile.api.Event
-    name: "\U0001F1ED\U0001F1F7HR_1|578KB/s"
-    network: grpc
-    port: 443
-    server: 45.95.169.31
-    tls: true
-    type: vless
-    udp: true
-    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-    xudp: true
-    servername: cloud-3ijg.sagereef.org
   - fingerprint: ''
-    name: "\U0001F1FA\U0001F1F8US_1|767KB/s"
+    name: "\U0001F1F9\U0001F1FCTW_1|1.6MB/s"
     password: 0324fbc29561
     port: 443
-    server: sdf65h46wr.df6h451rh.xin
+    server: mfjh645drfj1dr6j5.df6h451rh.xin
     skip-cert-verify: true
-    sni: sdf65h46wr.df6h451rh.xin
+    sni: px.ads.linkedin.com
     type: anytls
     udp: true
     username: 0324fbc29561
