@@ -1,99 +1,62 @@
 proxies:
     - fingerprint: ""
-      name: "\U0001F1ED\U0001F1F0HK_1|1.5MB/s"
-      password: 2902c46c8493
-      port: "443"
-      server: ibsdsf.df6h451rh.xin
-      skip-cert-verify: true
-      sni: docs.microsoft.com
-      type: anytls
-      udp: true
-      username: 2902c46c8493
-    - fingerprint: ""
-      name: "\U0001F1F9\U0001F1FCTW_1|2.8MB/s"
-      password: 2902c46c8493
-      port: "443"
-      server: rtifgjdr.df6h451rh.xin
-      skip-cert-verify: true
-      sni: docs.microsoft.com
-      type: anytls
-      udp: true
-      username: 2902c46c8493
-    - fingerprint: ""
-      name: "\U0001F1FA\U0001F1F8US_1|1.3MB/s"
+      name: "\U0001F1F9\U0001F1FCTW_1|519KB/s"
       password: 0324fbc29561
       port: "443"
-      server: sdf65h46wr.df6h451rh.xin
+      server: a54ge.df6h451rh.xin
       skip-cert-verify: true
-      sni: images.ctfassets.net
+      sni: docs.microsoft.com
       type: anytls
       udp: true
       username: 0324fbc29561
-    - client-fingerprint: chrome
-      encryption: none
-      name: "\U0001F1F3\U0001F1F1NL_1|1.3MB/s"
-      network: xhttp
+    - cipher: 2022-blake3-chacha20-poly1305
+      name: "\U0001F1E9\U0001F1EADE_1|2.9MB/s"
+      password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
       port: "443"
-      server: 201.34.142.108
-      tls: true
-      type: vless
+      server: 107.151.141.97
+      type: ss
       udp: true
-      uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-      xhttp-opts:
-        mode: auto
-        path: /assets/nlrelay01/
-      xudp: true
-    - client-fingerprint: edge
-      encryption: none
-      grpc-opts:
-        grpc-service-name: 99f2107b03f8
-      name: "\U0001F1FA\U0001F1F8US_2|1006KB/s"
-      network: grpc
+    - alpn:
+        - http/1.1
+      client-fingerprint: chrome
+      name: "\U0001F1EB\U0001F1EEFI_1|1.1MB/s"
+      network: ws
+      password: ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs
       port: "443"
-      reality-opts:
-        public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-        short-id: bd8f712209a9c283
-      server: 153.56.230.6
-      servername: 0592efg.us8.h1clayd.click
-      tls: true
-      type: vless
+      server: 5.222.50.86
+      skip-cert-verify: false
+      sni: 5.222.50.86
+      type: trojan
       udp: true
-      uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-      xudp: true
-    - client-fingerprint: firefox
-      encryption: none
-      grpc-opts:
-        grpc-service-name: 7b9452553f64
-      name: "\U0001F1E9\U0001F1EADE_1|1.0MB/s"
-      network: grpc
-      port: "443"
-      reality-opts:
-        public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-        short-id: 54a479e84023e8c0
-      server: c2a3fcg.de27.hopnode.icu
-      servername: c2a3fcg.de27.hopnode.icu
+      ws-opts:
+        headers:
+            User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/37.0.2062.120 Safari/537.36
+        path: /connect/c793b4d749868ce5ebc23da06570f20e
+    - alterId: "0"
+      cipher: auto
+      name: "\U0001F1EC\U0001F1E7GB_1|1.7MB/s"
+      network: ws
+      port: 443
+      server: uk01a.anyco.vip
+      servername: uk01a.anyco.vip
+      skip-cert-verify: false
       tls: true
-      type: vless
+      type: vmess
       udp: true
-      uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+      uuid: 9242ddb3-4b5c-451e-890a-7d7294a28f8f
+      ws-opts:
+        headers:
+            Host: www.bing.com
+        path: /ccLS/fsldse_192.m3u8
       xudp: true
-    - name: "\U0001F1FA\U0001F1F8US_3|2.7MB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_1|1.3MB/s"
       password: ""
-      port: "443"
-      server: 172.64.68.89
+      port: "1080"
+      server: 5.255.113.177
       skip-cert-verify: true
-      tls: true
-      type: http
+      type: socks5
       username: ""
-    - name: "\U0001F1FA\U0001F1F8US_4|648KB/s"
-      password: wxm83mqupmpl
-      port: "44445"
-      server: brd.superproxy.io
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: brd-customer-hl_4f3e0f76-zone-isp_proxy1-ip-31.204.16.90
-    - name: "\U0001F1FA\U0001F1F8US_5|762KB/s"
+    - name: "\U0001F1FA\U0001F1F8US_1|1011KB/s"
       password: ""
       port: "443"
       server: 68.235.56.51
@@ -101,7 +64,7 @@ proxies:
       tls: true
       type: http
       username: ""
-    - name: "\U0001F1E6\U0001F1F1AL_1|1.4MB/s"
+    - name: "\U0001F1E6\U0001F1F1AL_1|1.2MB/s"
       password: ""
       port: "443"
       server: 87.120.103.242
@@ -109,23 +72,15 @@ proxies:
       tls: true
       type: http
       username: ""
-    - name: "\U0001F1E7\U0001F1EABE_1|2.1MB/s"
+    - name: "\U0001F1E9\U0001F1EADE_2|1.7MB/s"
       password: ""
-      port: "443"
-      server: 146.70.123.98
+      port: "9002"
+      server: 158.173.154.5
       skip-cert-verify: true
       tls: true
       type: http
       username: ""
-    - name: "\U0001F1E9\U0001F1EADE_2|1005KB/s"
-      password: None
-      port: "443"
-      server: 149.36.50.1
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: ""
-    - name: "\U0001F1EB\U0001F1F7FR_1|2.2MB/s"
+    - name: "\U0001F1EB\U0001F1F7FR_1|1.5MB/s"
       password: ""
       port: "6103"
       server: 87.98.174.157
@@ -133,7 +88,7 @@ proxies:
       tls: true
       type: http
       username: ""
-    - name: "\U0001F1EC\U0001F1E7GB_1|1.4MB/s"
+    - name: "\U0001F1EC\U0001F1E7GB_2|830KB/s"
       password: ""
       port: "443"
       server: 212.102.63.31
@@ -141,15 +96,7 @@ proxies:
       tls: true
       type: http
       username: ""
-    - name: "\U0001F1F3\U0001F1F1NL_2|1.2MB/s"
-      password: ""
-      port: "443"
-      server: 149.36.51.129
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: ""
-    - name: "\U0001F1F3\U0001F1F1NL_3|560KB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_2|741KB/s"
       password: "null"
       port: "9002"
       server: 84.17.47.148
@@ -157,7 +104,7 @@ proxies:
       tls: true
       type: http
       username: "null"
-    - name: "\U0001F1F3\U0001F1F1NL_4|634KB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_3|745KB/s"
       password: "null"
       port: "9002"
       server: 84.17.47.125
@@ -165,15 +112,7 @@ proxies:
       tls: true
       type: http
       username: "null"
-    - name: "\U0001F1F3\U0001F1F1NL_5|1.5MB/s"
-      password: "null"
-      port: "9002"
-      server: 84.17.47.147
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: "null"
-    - name: "\U0001F1F3\U0001F1F1NL_6|901KB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_4|1.5MB/s"
       password: None
       port: "9002"
       server: 84.17.47.123
@@ -181,7 +120,7 @@ proxies:
       tls: true
       type: http
       username: ""
-    - name: "\U0001F1F3\U0001F1F1NL_7|1.5MB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_5|1.5MB/s"
       password: None
       port: "9002"
       server: 84.17.47.148
@@ -189,23 +128,7 @@ proxies:
       tls: true
       type: http
       username: ""
-    - name: "\U0001F1F3\U0001F1F1NL_8|1.2MB/s"
-      password: ""
-      port: "9002"
-      server: 84.17.47.124
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: ""
-    - name: "\U0001F1F7\U0001F1F4RO_1|1.3MB/s"
-      password: None
-      port: "9002"
-      server: 193.176.84.24
-      skip-cert-verify: true
-      tls: true
-      type: http
-      username: ""
-    - name: "\U0001F1FA\U0001F1F8US_6|1.7MB/s"
+    - name: "\U0001F1FA\U0001F1F8US_2|1.8MB/s"
       password: ""
       port: "443"
       server: 172.64.69.89
@@ -213,18 +136,183 @@ proxies:
       tls: true
       type: http
       username: ""
-    - fingerprint: ""
-      name: "\U0001F1F9\U0001F1FCTW_2|2.4MB/s"
-      password: 2902c46c8493
-      port: "443"
-      server: er8u54dh.df6h451rh.xin
+    - name: "\U0001F1F9\U0001F1FCTW_2|4.3MB/s"
+      password: exaxgqkKkd0TAMrCxeonWg==
+      port: "1443"
+      server: twmoon1-cdn-route.couldflare-cdn.com
       skip-cert-verify: true
-      sni: px.ads.linkedin.com
-      type: anytls
-      udp: true
-      username: 2902c46c8493
+      tls: true
+      type: http
+      username: mrwdfNTD8M79LCukCieldrqZWqs=
+    - name: "\U0001F1F7\U0001F1F4RO_1|585KB/s"
+      password: "null"
+      port: "9002"
+      server: 193.176.84.27
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F7\U0001F1F4RO_2|1.2MB/s"
+      password: "null"
+      port: "9002"
+      server: 193.176.84.35
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1EF\U0001F1F5JP_1|3.1MB/s"
+      password: ""
+      port: "443"
+      server: fan.571589.xyz
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_3|1.7MB/s"
+      password: "null"
+      port: "9002"
+      server: 193.176.84.31
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F7\U0001F1F4RO_4|706KB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.37
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1FA\U0001F1F8US_3|532KB/s"
+      password: 75bPoRcB
+      port: "62000"
+      server: 216.132.114.27
+      skip-cert-verify: true
+      type: socks5
+      username: JzufiJ62
+    - name: "\U0001F1F8\U0001F1EASE_1|2.1MB/s"
+      password: ""
+      port: "443"
+      server: 149.50.216.65
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1FARU_1|1.3MB/s"
+      password: ""
+      port: "443"
+      server: 82.147.71.46
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1FA\U0001F1F8US_4|593KB/s"
+      password: 8ad5eunh3y35
+      port: "44445"
+      server: brd.superproxy.io
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: brd-customer-hl_73a5da09-zone-isp_proxy2-ip-64.49.174.162
+    - name: "\U0001F1F7\U0001F1F4RO_5|720KB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.34
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_6|1.4MB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.17
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_3|1.6MB/s"
+      password: ""
+      port: "443"
+      server: 193.233.75.115
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_4|805KB/s"
+      password: ""
+      port: "8443"
+      server: 77.221.136.60
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1FA\U0001F1F8US_5|1.5MB/s"
+      password: mrlo2mp61vrn
+      port: "44445"
+      server: brd.superproxy.io
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: brd-customer-hl_1558b96b-zone-isp_proxy1-ip-31.204.16.249
+    - name: "\U0001F1E9\U0001F1EADE_5|1.8MB/s"
+      password: ""
+      port: "443"
+      server: 149.36.50.1
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_6|1.1MB/s"
+      password: ""
+      port: "443"
+      server: 63.180.250.201
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E7\U0001F1EABE_1|1.4MB/s"
+      password: ""
+      port: "443"
+      server: 146.70.123.98
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_7|1.3MB/s"
+      password: None
+      port: "443"
+      server: 149.36.50.1
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_8|744KB/s"
+      password: None
+      port: "9002"
+      server: 158.173.154.4
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_6|1.4MB/s"
+      password: ""
+      port: "443"
+      server: 149.36.51.129
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_7|1.1MB/s"
+      password: ""
+      port: "9002"
+      server: 84.17.47.124
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
     - fingerprint: ""
-      name: "\U0001F1EC\U0001F1E7GB_2|1.5MB/s"
+      name: "\U0001F1EC\U0001F1E7GB_3|986KB/s"
       password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
       port: "443"
       server: gb002.fjolskylduoryggisverndar.com
@@ -233,17 +321,49 @@ proxies:
       type: anytls
       udp: true
       username: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
-    - cipher: aes-256-cfb
-      name: "\U0001F1F2\U0001F1FEMY_1|3.4MB/s"
-      password: amazonskr05
+    - cipher: 2022-blake3-chacha20-poly1305
+      name: "\U0001F1E9\U0001F1EADE_9|883KB/s"
+      password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
       port: "443"
-      server: 47.250.88.209
+      server: 15.188.78.80
       type: ss
       udp: true
+    - cipher: 2022-blake3-chacha20-poly1305
+      name: "\U0001F1E9\U0001F1EADE_10|2.0MB/s"
+      password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+      port: "443"
+      server: 47.254.148.169
+      type: ss
+      udp: true
+    - client-fingerprint: chrome
+      name: "\U0001F1EF\U0001F1F5JP_2|3.7MB/s"
+      password: 2tGvJsF7BayQpvr071fYtIYo
+      port: "443"
+      server: starlink-jp8.1card.cc
+      skip-cert-verify: true
+      sni: www.cloudflare.com
+      type: trojan
+      udp: true
+    - alpn:
+        - h3
+        - h2
+        - http/1.1
+      client-fingerprint: chrome
+      name: "\U0001F1F3\U0001F1F1NL_8|1011KB/s"
+      network: xhttp
+      port: "443"
+      server: miva.netvia.ir
+      servername: nevra.netvia.ir
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4c687ae5-3a56-4269-950c-ea7306db566d
+      xhttp-opts: {}
+      xudp: true
     - alpn:
         - h2
       client-fingerprint: firefox
-      name: "\U0001F1F3\U0001F1F1NL_9|1022KB/s"
+      name: "\U0001F1F3\U0001F1F1NL_9|1.9MB/s"
       network: xhttp
       port: "443"
       server: 196.240.4.22
@@ -253,4 +373,34 @@ proxies:
       udp: true
       uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
       xhttp-opts: {}
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1F3\U0001F1F1NL_10|1.1MB/s"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+        short-id: 1c3e8241a8743df9
+      server: 178.254.168.56
+      servername: brointelengence.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 23330bd9-62f9-0001-b0a2-41c7951bb51b
+      xudp: true
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: "\U0001F1F8\U0001F1ECSG_1|722KB/s"
+      network: tcp
+      port: "47776"
+      reality-opts:
+        public-key: -8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM
+        short-id: d819a4be9016
+      server: sg.075661.xyz
+      servername: yahoo.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7d4a8e01-a063-4745-a791-e24233a14a5d
       xudp: true
