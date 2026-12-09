@@ -1,12 +1,53 @@
 proxies:
-  - name: "\U0001F1E7\U0001F1EABE_1|639KB/s"
+  - client-fingerprint: safari
+    flow: xtls-rprx-vision
+    name: "\U0001F1F8\U0001F1ECSG_1|931KB/s"
+    network: tcp
     port: 443
-    server: 146.70.123.98
+    reality-opts:
+      public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+      short-id: "52cec7b7cc6880ad"
+    server: 163.128.99.186
+    tls: true
+    type: vless
+    udp: true
+    uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+    servername: www.apple.com
+  - name: "\U0001F1EC\U0001F1E7GB_1|1.1MB/s"
+    port: 443
+    server: 212.102.63.31
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: "\U0001F1E9\U0001F1EADE_1|1.6MB/s"
+  - name: "\U0001F1F3\U0001F1F1NL_1|1.1MB/s"
+    port: 443
+    server: 149.36.51.129
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8US_1|1.8MB/s"
+    port: 443
+    server: 172.64.69.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8US_2|1.8MB/s"
+    port: 443
+    server: 172.64.68.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+  - name: "\U0001F1F8\U0001F1EASE_1|951KB/s"
+    port: 443
+    server: 146.70.242.130
+    skip-cert-verify: true
+    sni: 146.70.242.130
+    tls: true
+    type: http
+  - name: "\U0001F1E9\U0001F1EADE_1|1.2MB/s"
     password: None
     port: 443
     server: 149.36.50.1
@@ -14,74 +55,16 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: "\U0001F1E9\U0001F1EADE_2|912KB/s"
-    port: 9002
-    server: 158.173.154.1
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1E9\U0001F1EADE_3|1.0MB/s"
-    password: None
-    port: 9002
-    server: 158.173.154.4
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1E9\U0001F1EADE_4|1.3MB/s"
-    port: 9002
-    server: 158.173.154.5
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1EB\U0001F1F7FR_1|767KB/s"
-    port: 6103
-    server: 87.98.174.157
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1EC\U0001F1E7GB_1|1.6MB/s"
-    port: 443
-    server: 212.102.63.31
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_1|1.7MB/s"
-    port: 443
-    server: 149.36.51.129
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_2|1.6MB/s"
+  - name: "\U0001F1F3\U0001F1F1NL_2|668KB/s"
     password: 'null'
     port: 9002
-    server: 84.17.47.125
+    server: 84.17.47.147
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
     username: 'null'
-  - name: "\U0001F1F3\U0001F1F1NL_3|622KB/s"
-    port: 9002
-    server: 84.17.47.125
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_4|810KB/s"
-    password: None
-    port: 9002
-    server: 84.17.47.149
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_5|677KB/s"
+  - name: "\U0001F1F3\U0001F1F1NL_3|969KB/s"
     password: None
     port: 9002
     server: 84.17.47.148
@@ -89,46 +72,236 @@ proxies:
     tls: true
     type: http
     udp: true
-  - name: "\U0001F1F7\U0001F1F4RO_1|1.1MB/s"
+  - name: "\U0001F1F9\U0001F1FCTW_1|3.6MB/s"
+    password: exaxgqkKkd0TAMrCxeonWg==
+    port: 443
+    server: tw4-cdn-route.couldflare-cdn.com
+    tls: true
+    type: http
+    username: mrwdfNTD8M79LCukCieldrqZWqs=
+    sni: tw4-cdn-route.couldflare-cdn.com
+  - name: "\U0001F1EC\U0001F1E7GB_2|699KB/s|P002-260618"
+    password: None
+    port: 443
+    server: 37.120.233.50
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - name: "\U0001F1E8\U0001F1EDCH_1|988KB/s|R002-260618"
+    port: 9443
+    server: 37.120.213.210
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - name: "\U0001F1E8\U0001F1FFCZ_1|785KB/s"
+    password: ''
+    port: 443
+    server: 185.216.35.66
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ''
+    x-toolall-mihomo: true
+  - name: "\U0001F1ED\U0001F1FAHU_1|717KB/s|R002-260618"
+    port: 443
+    server: 146.70.203.18
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - name: "\U0001F1EC\U0001F1E7GB_3|1.2MB/s|R002-260618"
+    port: 9443
+    server: 84.17.50.214
+    skip-cert-verify: true
+    sub_tag: R002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - name: "\U0001F1F8\U0001F1EASE_2|1.3MB/s"
+    port: 443
+    server: 149.50.216.65
+    skip-cert-verify: true
+    tls: true
+    type: http
+  - name: "\U0001F1FA\U0001F1F8US_3|1.1MB/s"
+    port: 443
+    server: 149.34.248.65
+    skip-cert-verify: true
+    sni: 149.34.248.65
+    tls: true
+    type: http
+  - name: "\U0001F1FA\U0001F1F8US_4|1015KB/s|K001-260618"
+    password: None
+    port: 9443
+    server: 149.88.21.140
+    skip-cert-verify: true
+    sub_tag: K001-260618
+    tls: true
+    type: http
+    udp: true
+    username: ''
+    x-toolall-mihomo: true
+  - name: "\U0001F1EA\U0001F1E8EC_1|908KB/s"
+    password: ''
+    port: 9443
+    server: 38.165.231.71
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ''
+    x-toolall-mihomo: true
+  - name: "\U0001F1FA\U0001F1F8US_5|2.4MB/s"
+    password: 9p27ahf20ga4
+    port: 44445
+    server: brd.superproxy.io
+    type: http
+    username: brd-customer-hl_f9afca3e-zone-isp_proxy1-ip-185.97.0.43
+  - name: "\U0001F1FA\U0001F1F8US_6|1.4MB/s"
+    password: 17rv2wmf17q7
+    port: 44445
+    server: brd.superproxy.io
+    tls: true
+    type: http
+    username: brd-customer-hl_798982fb-zone-isp_proxy1-ip-46.202.48.27
+    sni: brd.superproxy.io
+  - name: "\U0001F1FA\U0001F1F8US_7|697KB/s"
+    password: vrplcn1125fs
+    port: 44445
+    server: brd.superproxy.io
+    type: http
+    username: brd-customer-hl_0ddf8d2f-zone-isp_proxy1-ip-178.171.51.190
+  - name: "\U0001F1F9\U0001F1EDTH_1|4.4MB/s"
+    password: VAwyJQX0iKMJiyCw5UVK9wGH
+    port: 42000
+    server: 103.14.164.30
+    type: socks5
+    username: route164JIa2CBPxfy
+  - name: "\U0001F1FA\U0001F1F8US_8|871KB/s"
+    password: y1b477173dui
+    port: 44445
+    server: brd.superproxy.io
+    tls: true
+    type: http
+    username: brd-customer-hl_91929227-zone-isp_proxy1-ip-178.171.35.144
+    sni: brd.superproxy.io
+  - name: "\U0001F1EE\U0001F1E9ID_1|2.2MB/s"
+    password: APJ7RmY9
+    port: 62000
+    server: 202.155.99.32
+    type: http
+    username: gebHTLF6
+  - name: "\U0001F1FA\U0001F1F8US_9|983KB/s"
+    password: 7nps29zz4w79
+    port: 44445
+    server: brd.superproxy.io
+    tls: true
+    type: http
+    username: brd-customer-hl_c2eafe5f-zone-isp_proxy1-ip-91.108.217.150
+    sni: brd.superproxy.io
+  - name: "\U0001F1FA\U0001F1F8US_10|1.7MB/s"
+    password: ''
+    port: 9002
+    server: 138.199.35.201
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+    username: ''
+    x-toolall-mihomo: true
+  - name: "\U0001F1FA\U0001F1F8US_11|1.9MB/s"
     password: None
     port: 9002
-    server: 193.176.84.24
+    server: 138.199.35.219
     skip-cert-verify: true
     tls: true
     type: http
-    udp: true
-  - name: "\U0001F1FA\U0001F1F8US_1|554KB/s"
-    port: 443
-    server: 172.64.69.89
+    username: 'null'
+  - name: "\U0001F1F7\U0001F1F4RO_1|1018KB/s"
+    port: 9002
+    server: 193.176.84.40
     skip-cert-verify: true
     tls: true
     type: http
-    udp: true
-  - client-fingerprint: edge
-    grpc-opts:
-      grpc-service-name: 99f2107b03f8
-    name: "\U0001F1FA\U0001F1F8US_2|606KB/s"
-    network: grpc
+  - client-fingerprint: chrome
+    encryption: none
+    flow: xtls-rprx-vision
+    name: "\U0001F1EE\U0001F1F9IT_1|1.8MB/s"
+    network: tcp
     port: 443
     reality-opts:
-      public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-      short-id: "bd8f712209a9c283"
-    server: 153.56.230.6
-    skip-cert-verify: false
+      public-key: NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE
+      short-id: "8d068b86dc62227f"
+    server: 172.213.240.54
     tls: true
     type: vless
     udp: true
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    servername: 0592efg.us8.h1clayd.click
-  - cipher: 2022-blake3-chacha20-poly1305
-    name: "\U0001F1E9\U0001F1EADE_5|1.4MB/s"
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    uuid: 385773c5-dcda-436f-a271-7226ec6da178
+    xudp: true
+    servername: dl.google.com
+  - client-fingerprint: firefox
+    encryption: none
+    grpc-opts:
+      grpc-service-name: a27238d690f1
+    name: "\U0001F1EB\U0001F1EEFI_1|1007KB/s"
+    network: grpc
     port: 443
-    server: 47.254.149.88
-    skip-cert-verify: false
-    tls: false
-    type: ss
+    reality-opts:
+      public-key: gNzfcjuvYxhC5lvUYrr_c4g4PvM0P8fHPU2onruZWTo
+      short-id: "7876171ef1d2a639"
+    server: 185.223.57.105
+    tls: true
+    type: vless
     udp: true
+    uuid: 92be0508-c375-42d1-a2ed-717ac362fd73
+    xudp: true
+    servername: b7fc52g.fi16.safetunn.shop
+  - name: "\U0001F1FA\U0001F1F8US_12|1.7MB/s"
+    password: ''
+    port: 9002
+    server: 138.199.35.220
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F5\U0001F1F1PL_1|1.9MB/s"
+    password: ''
+    port: 443
+    server: 91.92.250.33
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F3\U0001F1F1NL_4|1.8MB/s"
+    password: ''
+    port: 9002
+    server: 84.17.47.150
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1FA\U0001F1F8US_13|2.5MB/s"
+    password: None
+    port: 9002
+    server: 138.199.35.206
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: 'null'
+  - name: "\U0001F1F0\U0001F1F7KR_1|953KB/s"
+    port: 1080
+    server: 183.106.215.208
+    type: socks5
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
