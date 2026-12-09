@@ -1,24 +1,34 @@
 proxies:
   - client-fingerprint: chrome
-    name: "\U0001F1ED\U0001F1F0HK_1|6.7MB/s"
-    network: tcp
-    password: 9ec9f3de-cb43-418e-9377-22e5e404c784
-    port: 27110
-    server: hkff.fzvip1.com
-    skip-cert-verify: true
-    sni: www.biliimg.com
-    type: trojan
-    udp: true
-  - fingerprint: ''
-    name: "\U0001F1ED\U0001F1F0HK_2|1.5MB/s"
-    password: 0324fbc29561
+    name: "\U0001F1F1\U0001F1F9LT_1|976KB/s"
     port: 443
-    server: 5641sdds.df6h451rh.xin
-    skip-cert-verify: true
-    sni: images.ctfassets.net
-    type: anytls
+    reality-opts:
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: "0b7a02ad3ef5b4e3"
+    server: 45.15.179.54
+    skip-cert-verify: false
+    tls: true
+    type: vless
     udp: true
-    username: 0324fbc29561
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    network: tcp
+    servername: bdc5a0t.lt4.h1clayd.click
+  - client-fingerprint: edge
+    grpc-opts:
+      grpc-service-name: 99f2107b03f8
+    name: "\U0001F1FA\U0001F1F8US_1|935KB/s"
+    network: grpc
+    port: 443
+    reality-opts:
+      public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
+      short-id: "bd8f712209a9c283"
+    server: 153.56.230.6
+    skip-cert-verify: false
+    tls: true
+    type: vless
+    udp: true
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    servername: 0592efg.us8.h1clayd.click
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
