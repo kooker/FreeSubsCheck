@@ -1,38 +1,21 @@
 proxies:
     - client-fingerprint: chrome
-      name: "\U0001F1E9\U0001F1EADE_1|676KB/s"
+      name: "\U0001F1ED\U0001F1F0HK_1|6.7MB/s"
       network: tcp
-      port: "8009"
-      server: 46.62.152.237
-      servername: hy.cksurge.ir
-      tls: true
-      type: vless
+      password: 9ec9f3de-cb43-418e-9377-22e5e404c784
+      port: "27110"
+      server: hkff.fzvip1.com
+      skip-cert-verify: true
+      sni: www.biliimg.com
+      type: trojan
       udp: true
-      uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-      xudp: true
-    - client-fingerprint: chrome
-      name: "\U0001F1E9\U0001F1EADE_2|691KB/s"
-      network: tcp
-      port: "8009"
-      server: static.237.152.62.46.clients.your-server.de
-      servername: hy.cksurge.ir
-      tls: true
-      type: vless
-      udp: true
-      uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-      xudp: true
-    - client-fingerprint: firefox
-      encryption: none
-      name: "\U0001F1F1\U0001F1F9LT_1|1.5MB/s"
-      network: tcp
+    - fingerprint: ""
+      name: "\U0001F1ED\U0001F1F0HK_2|1.5MB/s"
+      password: 0324fbc29561
       port: "443"
-      reality-opts:
-        public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-        short-id: 0b7a02ad3ef5b4e3
-      server: 45.15.179.54
-      servername: bdc5a0t.lt4.h1clayd.click
-      tls: true
-      type: vless
+      server: 5641sdds.df6h451rh.xin
+      skip-cert-verify: true
+      sni: images.ctfassets.net
+      type: anytls
       udp: true
-      uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-      xudp: true
+      username: 0324fbc29561
