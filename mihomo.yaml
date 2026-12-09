@@ -1,182 +1,41 @@
 proxies:
-  - alpn:
-      - h3
-    auth-str: dongtaiwang.com
-    down: 55 Mbps
-    name: "\U0001F1EB\U0001F1F7FR_1|2.0MB/s"
-    port: 24667
-    protocol: udp
-    server: 62.210.124.132
-    skip-cert-verify: true
-    sni: bing.com
-    type: hysteria
-    up: 11 Mbps
-  - alpn:
-      - h3
-    auth-str: dongtaiwang.com
-    down: '55'
-    name: "\U0001F1FA\U0001F1F8US_1|1.1MB/s"
-    password: dongtaiwang.com
-    port: 11008
-    server: 38.6.222.132
-    servername: bing.com
-    skip-cert-verify: true
-    sni: bing.com
-    type: hysteria
-    up: '11'
-  - name: "\U0001F1F8\U0001F1EASE_1|819KB/s"
-    port: 443
-    server: 149.50.216.65
-    skip-cert-verify: true
-    tls: true
-    type: http
-  - name: "\U0001F1E9\U0001F1EADE_1|1.1MB/s"
-    password: None
-    port: 443
-    server: 149.36.50.1
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - alpn:
-      - h2
-    client-fingerprint: firefox
-    encryption: none
-    grpc-opts:
-      grpc-service-name: mobile.api.Event
-    name: "\U0001F1ED\U0001F1F7HR_1|1.4MB/s"
-    network: grpc
-    port: 443
-    server: 45.95.169.31
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EADE_1|676KB/s"
+    network: tcp
+    port: 8009
+    server: 46.62.152.237
     tls: true
     type: vless
     udp: true
-    uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+    uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
     xudp: true
-    servername: cloud-3ijg.sagereef.org
-  - name: "\U0001F1E7\U0001F1EABE_1|834KB/s"
+    servername: hy.cksurge.ir
+  - client-fingerprint: chrome
+    name: "\U0001F1E9\U0001F1EADE_2|691KB/s"
+    network: tcp
+    port: 8009
+    server: static.237.152.62.46.clients.your-server.de
+    tls: true
+    type: vless
+    udp: true
+    uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+    xudp: true
+    servername: hy.cksurge.ir
+  - client-fingerprint: firefox
+    encryption: none
+    name: "\U0001F1F1\U0001F1F9LT_1|1.5MB/s"
+    network: tcp
     port: 443
-    server: 146.70.123.98
-    skip-cert-verify: true
+    reality-opts:
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: "0b7a02ad3ef5b4e3"
+    server: 45.15.179.54
     tls: true
-    type: http
+    type: vless
     udp: true
-  - name: "\U0001F1E9\U0001F1EADE_2|655KB/s"
-    port: 9002
-    server: 158.173.154.1
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1E9\U0001F1EADE_3|973KB/s"
-    password: None
-    port: 9002
-    server: 158.173.154.4
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1E9\U0001F1EADE_4|1.5MB/s"
-    port: 9002
-    server: 158.173.154.5
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1EB\U0001F1F7FR_2|1.3MB/s"
-    port: 6103
-    server: 87.98.174.157
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1EC\U0001F1E7GB_1|1.3MB/s"
-    port: 443
-    server: 212.102.63.31
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_1|1.6MB/s"
-    port: 443
-    server: 149.36.51.129
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_2|629KB/s"
-    password: 'null'
-    port: 9002
-    server: 84.17.47.148
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    username: 'null'
-  - name: "\U0001F1F3\U0001F1F1NL_3|795KB/s"
-    password: 'null'
-    port: 9002
-    server: 84.17.47.125
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    username: 'null'
-  - name: "\U0001F1F3\U0001F1F1NL_4|1.0MB/s"
-    port: 9002
-    server: 84.17.47.125
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_5|1.0MB/s"
-    password: 'null'
-    port: 9002
-    server: 84.17.47.147
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    username: 'null'
-  - name: "\U0001F1F3\U0001F1F1NL_6|967KB/s"
-    password: None
-    port: 9002
-    server: 84.17.47.149
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_7|1.2MB/s"
-    password: None
-    port: 9002
-    server: 84.17.47.123
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_8|2.0MB/s"
-    password: None
-    port: 9002
-    server: 84.17.47.148
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F7\U0001F1F4RO_1|531KB/s"
-    password: None
-    port: 9002
-    server: 193.176.84.24
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1FA\U0001F1F8US_2|2.6MB/s"
-    port: 443
-    server: 172.64.69.89
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    xudp: true
+    servername: bdc5a0t.lt4.h1clayd.click
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
