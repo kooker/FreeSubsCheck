@@ -1,19 +1,13 @@
 proxies:
-  - name: "\U0001F1F7\U0001F1FARU_1|1.4MB/s"
+  - auth: 41edb44c8e
+    name: "\U0001F1F7\U0001F1FARU_1|1.3MB/s"
     password: 41edb44c8e
     port: 11592
     server: 103.88.243.142
     skip-cert-verify: true
+    sni: srv-17e124.21freedom.net
     type: hysteria2
-    x-toolall-mihomo: true
-  - name: "\U0001F1F9\U0001F1FCTW_1|532KB/s"
-    password: exaxgqkKkd0TAMrCxeonWg==
-    port: 1443
-    server: twmoon1-cdn-route.couldflare-cdn.com
-    sni: twmoon1-cdn-route.couldflare-cdn.com
-    tls: true
-    type: http
-    username: mrwdfNTD8M79LCukCieldrqZWqs=
+    udp: true
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
