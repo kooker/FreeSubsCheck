@@ -1,92 +1,337 @@
 proxies:
-  - name: "\U0001F1EC\U0001F1E7GB_1|1.0MB/s"
+  - cipher: 2022-blake3-chacha20-poly1305
+    name: "\U0001F1E9\U0001F1EADE_1|2.8MB/s"
+    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+    port: 443
+    server: 13.36.234.143
+    type: ss
+    udp: true
+  - cipher: chacha20-ietf-poly1305
+    name: "\U0001F1F9\U0001F1F7TR_1|2.2MB/s"
+    password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
+    port: 2089
+    server: tr.subscriptionservice.ir
+    type: ss
+    udp: true
+  - client-fingerprint: chrome
+    encryption: none
+    http-opts:
+      headers:
+        Host:
+          - technolife.com
+      path:
+        - /
+    name: "\U0001F1F3\U0001F1F1NL_1|600KB/s"
+    network: http
+    port: 49448
+    reality-opts:
+      public-key: NfFW9fJiDRgE8y9wzlkW1YiSu8zc-cG6h04o6UBdUkY
+      short-id: "896ca4"
+    server: foriran.captain-na.com
+    tls: true
+    type: vless
+    udp: true
+    uuid: 0aee6f21-b9cc-47e4-a447-c83d0976d57c
+    xudp: true
+    servername: www.cloudflare.com
+  - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
+    http-opts:
+      headers:
+        Host:
+          - play.googleapis.com
+      path:
+        - /
+    name: "\U0001F1F9\U0001F1F7TR_2|1.7MB/s"
+    network: http
+    port: 8443
+    server: tr.subscriptionservice.ir
+    type: vless
+    udp: true
+    uuid: 1f34b473-d499-486b-ab48-a8eb31c9b03f
+    xudp: true
+  - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
+    http-opts:
+      headers:
+        Host:
+          - play.googleapis.com
+      path:
+        - /
+    name: "\U0001F1F9\U0001F1F7TR_3|2.2MB/s"
+    network: http
+    port: 8443
+    server: tr.subscriptionservice.ir
+    type: vless
+    udp: true
+    uuid: 2806c236-e19f-44f3-b60f-83e0a2f50211
+    xudp: true
+  - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
+    http-opts:
+      headers:
+        Host:
+          - play.googleapis.com
+      path:
+        - /
+    name: "\U0001F1F9\U0001F1F7TR_4|1.3MB/s"
+    network: http
+    port: 8443
+    server: tr.subscriptionservice.ir
+    type: vless
+    udp: true
+    uuid: 2c13e06f-278f-4ec4-a1d7-8094d1dc4277
+    xudp: true
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1F3\U0001F1F1NL_2|909KB/s"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+      short-id: "3c32e1d148f1b29c"
+    server: 196.242.10.27
+    tls: true
+    type: vless
+    udp: true
+    uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+    xudp: true
+    servername: 8d3887t.nl25.h1clayd.shop
+  - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
+    http-opts:
+      headers:
+        Host:
+          - play.googleapis.com
+      path:
+        - /
+    name: "\U0001F1F9\U0001F1F7TR_5|2.3MB/s"
+    network: http
+    port: 8443
+    server: tr.subscriptionservice.ir
+    type: vless
+    udp: true
+    uuid: 3e45751e-f658-4de4-a2da-66a2f0f18cee
+    xudp: true
+  - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
+    http-opts:
+      headers:
+        Host:
+          - play.googleapis.com
+      path:
+        - /
+    name: "\U0001F1F9\U0001F1F7TR_6|2.6MB/s"
+    network: http
+    port: 8443
+    server: tr.subscriptionservice.ir
+    type: vless
+    udp: true
+    uuid: 525d0004-f81a-49bb-bfab-4fe8e1a8b1ae
+    xudp: true
+  - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
+    http-opts:
+      headers:
+        Host:
+          - play.googleapis.com
+      path:
+        - /
+    name: "\U0001F1F9\U0001F1F7TR_7|1.8MB/s"
+    network: http
+    port: 8443
+    server: tr.subscriptionservice.ir
+    type: vless
+    udp: true
+    uuid: 52ecd916-ded6-4668-a572-8f40c5936875
+    xudp: true
+  - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
+    http-opts:
+      headers:
+        Host:
+          - play.googleapis.com
+      path:
+        - /
+    name: "\U0001F1F9\U0001F1F7TR_8|989KB/s"
+    network: http
+    port: 8443
+    server: tr.subscriptionservice.ir
+    type: vless
+    udp: true
+    uuid: 5d5b329e-857c-4403-85ab-ef32e3251496
+    xudp: true
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1F1\U0001F1F9LT_1|824KB/s"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+      short-id: "0b7a02ad3ef5b4e3"
+    server: 45.15.179.54
+    tls: true
+    type: vless
+    udp: true
+    uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+    xudp: true
+    servername: bdc5a0t.lt4.h1clayd.click
+  - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
+    http-opts:
+      headers:
+        Host:
+          - play.googleapis.com
+      path:
+        - /
+    name: "\U0001F1F9\U0001F1F7TR_9|977KB/s"
+    network: http
+    port: 8443
+    server: tr.subscriptionservice.ir
+    type: vless
+    udp: true
+    uuid: c297349a-02e0-435e-99e9-d6364cba6afd
+    xudp: true
+  - encryption: mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk
+    http-opts:
+      headers:
+        Host:
+          - play.googleapis.com
+      path:
+        - /
+    name: "\U0001F1F9\U0001F1F7TR_10|2.4MB/s"
+    network: http
+    port: 8443
+    server: tr.subscriptionservice.ir
+    type: vless
+    udp: true
+    uuid: e63564af-8695-442a-9ca4-b7f2ef74c46e
+    xudp: true
+  - fingerprint: ''
+    name: "\U0001F1F9\U0001F1FCTW_1|3.2MB/s"
+    password: 2902c46c8493
+    port: 443
+    server: rtifgjdr.df6h451rh.xin
+    skip-cert-verify: true
+    sni: docs.microsoft.com
+    type: anytls
+    udp: true
+    username: 2902c46c8493
+  - fingerprint: ''
+    name: "\U0001F1F9\U0001F1FCTW_2|554KB/s"
+    password: 0324fbc29561
+    port: 443
+    server: a54ge.df6h451rh.xin
+    skip-cert-verify: true
+    sni: docs.microsoft.com
+    type: anytls
+    udp: true
+    username: 0324fbc29561
+  - fingerprint: ''
+    name: "\U0001F1ED\U0001F1F0HK_1|2.0MB/s"
+    password: 2902c46c8493
+    port: 443
+    server: ibsdsf.df6h451rh.xin
+    skip-cert-verify: true
+    sni: docs.microsoft.com
+    type: anytls
+    udp: true
+    username: 2902c46c8493
+  - fingerprint: ''
+    name: "\U0001F1FA\U0001F1F8US_1|767KB/s"
+    password: 0324fbc29561
+    port: 443
+    server: sdf65h46wr.df6h451rh.xin
+    skip-cert-verify: true
+    sni: sdf65h46wr.df6h451rh.xin
+    type: anytls
+    udp: true
+    username: 0324fbc29561
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1F3\U0001F1F1NL_3|1.5MB/s"
+    network: xhttp
+    port: 443
+    server: 201.34.142.108
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    xhttp-opts:
+      mode: auto
+      path: /assets/nlrelay01/
+    xudp: true
+    servername: 201.34.142.108
+  - alpn:
+      - h3
+    client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1FA\U0001F1F8US_2|1.9MB/s"
+    network: xhttp
+    port: 443
+    server: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
+    tls: true
+    type: vless
+    udp: true
+    uuid: 03e379c4-3598-4741-a67f-3736b5c394d0
+    xhttp-opts:
+      host: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
+      mode: auto
+      path: /8cmzT1ynu031eIgNw
+    xudp: true
+    servername: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
+  - fingerprint: ''
+    name: "\U0001F1F9\U0001F1FCTW_3|2.3MB/s"
+    password: 2902c46c8493
+    port: 443
+    server: er8u54dh.df6h451rh.xin
+    skip-cert-verify: true
+    sni: px.ads.linkedin.com
+    type: anytls
+    udp: true
+    username: 2902c46c8493
+  - client-fingerprint: chrome
+    encryption: none
+    http-opts:
+      headers:
+        Host:
+          - technolife.com
+      path:
+        - /
+    name: "\U0001F1FB\U0001F1F3VN_1|4.1MB/s"
+    network: http
+    port: 25272
+    reality-opts:
+      public-key: G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU
+      short-id: "f3a10622fe"
+    server: kir4.crackerbinam.org
+    tls: true
+    type: vless
+    udp: true
+    uuid: f592a058-bfb6-447e-b849-fd169b65b301
+    xudp: true
+    servername: www.cloudflare.com
+  - auth: 41edb44c8e
+    name: "\U0001F1F7\U0001F1FARU_1|3.0MB/s"
+    password: 41edb44c8e
+    port: 11592
+    server: 103.88.243.142
+    skip-cert-verify: true
+    sni: srv-17e124.21freedom.net
+    type: hysteria2
+  - name: "\U0001F1EC\U0001F1E7GB_1|2.0MB/s"
     port: 443
     server: 212.102.63.31
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_1|906KB/s"
-    port: 443
-    server: 149.36.51.129
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1FA\U0001F1F8US_1|611KB/s"
+  - name: "\U0001F1FA\U0001F1F8US_3|1.1MB/s"
     port: 443
     server: 172.64.69.89
     skip-cert-verify: true
     tls: true
     type: http
     udp: true
-  - name: "\U0001F1F8\U0001F1EASE_1|1.1MB/s"
+  - name: "\U0001F1FA\U0001F1F8US_4|2.5MB/s"
     port: 443
-    server: 146.70.242.130
-    skip-cert-verify: true
-    sni: 146.70.242.130
-    tls: true
-    type: http
-  - name: "\U0001F1E8\U0001F1FFCZ_1|996KB/s"
-    port: 443
-    server: 185.216.35.66
+    server: 172.64.68.89
     skip-cert-verify: true
     tls: true
     type: http
-    udp: true
-    x-toolall-mihomo: true
-  - name: "\U0001F1ED\U0001F1FAHU_1|1.1MB/s|R002-260618"
-    port: 443
-    server: 146.70.203.18
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-    x-toolall-mihomo: true
-  - name: "\U0001F1EC\U0001F1E7GB_2|869KB/s|R002-260618"
-    port: 9443
-    server: 84.17.50.214
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-    x-toolall-mihomo: true
-  - name: "\U0001F1E7\U0001F1ECBG_1|541KB/s|R002-260618"
-    password: None
-    port: 443
-    server: 185.94.192.210
-    skip-cert-verify: true
-    sub_tag: R002-260618
-    tls: true
-    type: http
-    udp: true
-    x-toolall-mihomo: true
-  - name: "\U0001F1E7\U0001F1EABE_1|1.1MB/s"
-    port: 443
-    server: 146.70.123.98
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1E9\U0001F1EADE_1|888KB/s"
-    password: None
-    port: 443
-    server: 149.36.50.1
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F9\U0001F1FCTW_1|734KB/s"
-    password: exaxgqkKkd0TAMrCxeonWg==
-    port: 443
-    server: tw4-cdn-route.couldflare-cdn.com
-    sni: tw4-cdn-route.couldflare-cdn.com
-    tls: true
-    type: http
-    username: mrwdfNTD8M79LCukCieldrqZWqs=
-  - name: "\U0001F1E8\U0001F1EDCH_1|570KB/s|K001-260618"
+  - name: "\U0001F1E8\U0001F1EDCH_1|976KB/s|K001-260618"
     password: ''
     port: 9443
     server: 149.88.27.33
@@ -97,7 +342,7 @@ proxies:
     udp: true
     username: ''
     x-toolall-mihomo: true
-  - name: "\U0001F1E7\U0001F1E6BA_1|745KB/s|P002-260618"
+  - name: "\U0001F1E7\U0001F1E6BA_1|2.1MB/s|P002-260618"
     password: None
     port: 9443
     server: 185.164.35.16
@@ -107,39 +352,28 @@ proxies:
     type: http
     udp: true
     x-toolall-mihomo: true
-  - name: "\U0001F1F9\U0001F1EDTH_1|630KB/s"
-    password: VAwyJQX0iKMJiyCw5UVK9wGH
-    port: 42000
-    server: 103.14.164.30
-    type: socks5
-    username: route164JIa2CBPxfy
-  - name: "\U0001F1F9\U0001F1EDTH_2|1.7MB/s"
-    password: VAwyJQX0iKMJiyCw5UVK9wGH
-    port: 42000
-    server: 103.14.164.202
-    type: socks5
-    username: route164JIa2CBPxfy
-  - name: "\U0001F1F3\U0001F1F1NL_2|575KB/s|R002-260618"
-    port: 9443
-    server: 161.129.60.66
-    skip-cert-verify: true
-    sub_tag: R002-260618
+  - client-fingerprint: firefox
+    encryption: none
+    flow: xtls-rprx-vision
+    name: "\U0001F1F8\U0001F1EASE_1|957KB/s"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+      short-id: ''
+    server: 136.148.219.215
     tls: true
-    type: http
+    type: vless
     udp: true
-    x-toolall-mihomo: true
-  - name: "\U0001F1F9\U0001F1EDTH_3|824KB/s"
-    password: 4bnDELxq
-    port: 62000
-    server: 131.143.142.68
+    uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+    xudp: true
+    servername: samtalsrum.mooo.com
+  - name: "\U0001F1FA\U0001F1F8US_5|1.4MB/s"
+    password: test123
+    port: 1080
+    server: 104.168.249.36
     type: socks5
-    username: 91X6zEp7
-  - name: "\U0001F1F9\U0001F1EDTH_4|576KB/s"
-    password: YlRoWvE0dL_cUqS94wPeKnA4
-    port: 62000
-    server: 87.84.49.140
-    type: socks5
-    username: ks878449260d
+    username: test123
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
