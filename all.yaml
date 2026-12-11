@@ -1,10 +1,165 @@
 proxies:
-    - auth: 41edb44c8e
-      name: "\U0001F1F7\U0001F1FARU_1|1.3MB/s"
-      password: 41edb44c8e
-      port: 11592
-      server: 103.88.243.142
+    - name: "\U0001F1E7\U0001F1EABE_1|1.3MB/s"
+      port: 443
+      server: 146.70.123.98
       skip-cert-verify: true
-      sni: srv-17e124.21freedom.net
-      type: hysteria2
+      tls: true
+      type: http
       udp: true
+    - name: "\U0001F1E9\U0001F1EADE_1|1.3MB/s"
+      password: None
+      port: 443
+      server: 149.36.50.1
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1E9\U0001F1EADE_2|758KB/s"
+      port: 9002
+      server: 158.173.154.1
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1E9\U0001F1EADE_3|1.4MB/s"
+      password: None
+      port: 9002
+      server: 158.173.154.4
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1E9\U0001F1EADE_4|1.3MB/s"
+      port: 9002
+      server: 158.173.154.5
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1EB\U0001F1F7FR_1|1.5MB/s"
+      port: 6103
+      server: 87.98.174.157
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1EC\U0001F1E7GB_1|1.4MB/s"
+      port: 443
+      server: 212.102.63.31
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_1|1.3MB/s"
+      port: 443
+      server: 149.36.51.129
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_2|1.0MB/s"
+      password: "null"
+      port: 9002
+      server: 84.17.47.125
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_3|725KB/s"
+      port: 9002
+      server: 84.17.47.125
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_4|878KB/s"
+      password: "null"
+      port: 9002
+      server: 84.17.47.147
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_5|669KB/s"
+      password: None
+      port: 9002
+      server: 84.17.47.149
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - name: "\U0001F1F3\U0001F1F1NL_6|815KB/s"
+      port: 9002
+      server: 84.17.47.124
+      skip-cert-verify: true
+      tls: true
+      type: http
+      udp: true
+    - fingerprint: ""
+      name: "\U0001F1FA\U0001F1F8US_1|1.2MB/s"
+      password: 0324fbc29561
+      port: "443"
+      server: sdf65h46wr.df6h451rh.xin
+      skip-cert-verify: true
+      sni: images.ctfassets.net
+      type: anytls
+      udp: true
+      username: 0324fbc29561
+    - fingerprint: ""
+      name: "\U0001F1ED\U0001F1F0HK_1|880KB/s"
+      password: 0324fbc29561
+      port: "443"
+      server: 5641sdds.df6h451rh.xin
+      skip-cert-verify: true
+      sni: images.ctfassets.net
+      type: anytls
+      udp: true
+      username: 0324fbc29561
+    - fingerprint: ""
+      name: "\U0001F1FA\U0001F1F8US_2|1.1MB/s"
+      password: 0324fbc29561
+      port: "443"
+      server: sdf65h46wr.df6h451rh.xin
+      skip-cert-verify: true
+      sni: sdf65h46wr.df6h451rh.xin
+      type: anytls
+      udp: true
+      username: 0324fbc29561
+    - client-fingerprint: chrome
+      encryption: none
+      name: "\U0001F1F3\U0001F1F1NL_7|1.5MB/s"
+      network: xhttp
+      port: "443"
+      server: 201.34.142.108
+      servername: 201.34.142.108
+      tls: true
+      type: vless
+      udp: true
+      uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+      xhttp-opts:
+        mode: auto
+        path: /assets/nlrelay01/
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      http-opts:
+        headers:
+            Host:
+                - technolife.com
+        path:
+            - /
+      name: "\U0001F1FB\U0001F1F3VN_1|4.4MB/s"
+      network: http
+      port: "25272"
+      reality-opts:
+        public-key: G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU
+        short-id: f3a10622fe
+      server: kir4.crackerbinam.org
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: f592a058-bfb6-447e-b849-fd169b65b301
+      xudp: true
