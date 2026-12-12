@@ -1,38 +1,4 @@
 proxies:
-  - auth: 41edb44c8e
-    name: "\U0001F1F7\U0001F1FARU_1|2.9MB/s"
-    password: 41edb44c8e
-    port: 11592
-    server: 103.88.243.142
-    skip-cert-verify: true
-    sni: srv-17e124.21freedom.net
-    type: hysteria2
-  - name: "\U0001F1EC\U0001F1E7GB_1|2.0MB/s"
-    port: 443
-    server: 212.102.63.31
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1E8\U0001F1EDCH_1|1.8MB/s|K001-260618"
-    port: 9443
-    server: 149.88.27.33
-    skip-cert-verify: true
-    sub_tag: K001-260618
-    tls: true
-    type: http
-    udp: true
-    x-toolall-mihomo: true
-  - name: "\U0001F1E7\U0001F1E6BA_1|1.8MB/s|P002-260618"
-    password: None
-    port: 9443
-    server: 185.164.35.16
-    skip-cert-verify: true
-    sub_tag: P002-260618
-    tls: true
-    type: http
-    udp: true
-    x-toolall-mihomo: true
   - encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
     http-opts:
       headers:
@@ -41,7 +7,7 @@ proxies:
       method: GET
       path:
         - /
-    name: "\U0001F1EB\U0001F1EEFI_1|556KB/s"
+    name: "\U0001F1EB\U0001F1EEFI_1|925KB/s"
     network: http
     port: 8880
     server: swe4.mlbaz.ir
@@ -49,139 +15,22 @@ proxies:
     type: vless
     udp: true
     uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
-  - client-fingerprint: firefox
-    name: "\U0001F1F3\U0001F1F1NL_1|728KB/s"
-    network: xhttp
-    port: 443
-    server: 196.240.6.120
-    tls: true
-    type: vless
-    udp: true
-    uuid: 20be5387-ac14-45ea-a9d5-9ceb89eb64da
-    xhttp-opts:
-      mode: auto
-      path: /
-    servername: 20be5387.ferrin.uk
-  - client-fingerprint: chrome
-    name: "\U0001F1F3\U0001F1F1NL_2|1.9MB/s"
-    network: xhttp
-    port: 443
-    server: 201.34.142.108
-    tls: true
-    type: vless
-    udp: true
-    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-    xhttp-opts:
-      mode: auto
-      path: /assets/nlrelay01/
   - alpn:
-      - h3
-    auth-str: dongtaiwang.com
-    auth_str: dongtaiwang.com
-    down: 55
-    name: "\U0001F1FA\U0001F1F8US_1|934KB/s"
-    port: 11008
-    protocol: udp
-    server: 38.6.222.132
-    skip-cert-verify: true
-    sni: bing.com
-    type: hysteria
-    udp: true
-    up: 11
-  - name: "\U0001F1E7\U0001F1EABE_1|1.8MB/s"
+      - http/1.1
+    client-fingerprint: android
+    name: "\U0001F1FA\U0001F1F8US_1|729KB/s"
+    network: xhttp
     port: 443
-    server: 146.70.123.98
-    skip-cert-verify: true
+    server: u2.iran.kz.ci
     tls: true
-    type: http
+    type: vless
     udp: true
-  - name: "\U0001F1E9\U0001F1EADE_1|2.1MB/s"
-    password: None
-    port: 443
-    server: 149.36.50.1
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1E9\U0001F1EADE_2|1.1MB/s"
-    port: 9002
-    server: 158.173.154.1
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1E9\U0001F1EADE_3|557KB/s"
-    password: None
-    port: 9002
-    server: 158.173.154.4
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1E9\U0001F1EADE_4|527KB/s"
-    port: 9002
-    server: 158.173.154.5
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_3|1.1MB/s"
-    port: 443
-    server: 149.36.51.129
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_4|1.4MB/s"
-    password: 'null'
-    port: 9002
-    server: 84.17.47.148
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    username: 'null'
-  - name: "\U0001F1F3\U0001F1F1NL_5|1.2MB/s"
-    password: 'null'
-    port: 9002
-    server: 84.17.47.125
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    username: 'null'
-  - name: "\U0001F1F3\U0001F1F1NL_6|1.0MB/s"
-    password: 'null'
-    port: 9002
-    server: 84.17.47.147
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-    username: 'null'
-  - name: "\U0001F1F3\U0001F1F1NL_7|823KB/s"
-    password: None
-    port: 9002
-    server: 84.17.47.123
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F3\U0001F1F1NL_8|1.4MB/s"
-    port: 9002
-    server: 84.17.47.124
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
-  - name: "\U0001F1F7\U0001F1F4RO_1|2.2MB/s"
-    password: None
-    port: 9002
-    server: 193.176.84.24
-    skip-cert-verify: true
-    tls: true
-    type: http
-    udp: true
+    uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
+    xhttp-opts:
+      host: u2.iran.kz.ci
+      mode: auto
+      path: /dHDYcThDj41G04x5009
+    servername: u2.iran.kz.ci
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
