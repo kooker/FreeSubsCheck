@@ -1,40 +1,53 @@
 proxies:
-    - auth: 41edb44c8e
-      name: "\U0001F1F7\U0001F1FARU_1|3.4MB/s"
-      password: 41edb44c8e
-      port: 11592
-      server: 103.88.243.142
+    - client-fingerprint: chrome
+      name: "\U0001F1ED\U0001F1F0HK_1|2.8MB/s"
+      password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+      port: "27110"
+      server: f01.fzvip1.com
       skip-cert-verify: true
-      sni: srv-17e124.21freedom.net
-      type: hysteria2
-    - name: "\U0001F1EC\U0001F1E7GB_1|2.1MB/s"
-      port: 443
-      server: 212.102.63.31
-      skip-cert-verify: true
-      tls: true
-      type: http
+      sni: www.biliimg.com
+      type: trojan
       udp: true
-    - name: "\U0001F1FA\U0001F1F8US_1|1.3MB/s"
-      port: 443
-      server: 172.64.69.89
+    - client-fingerprint: chrome
+      name: "\U0001F1F9\U0001F1FCTW_1|688KB/s"
+      password: 13ad57a3-0db2-417d-9da3-85c6842c2534
+      port: "27150"
+      server: f01.fzvip1.com
       skip-cert-verify: true
-      tls: true
-      type: http
+      sni: www.biliimg.com
+      type: trojan
       udp: true
-    - name: "\U0001F1FA\U0001F1F8US_2|827KB/s"
-      port: 443
-      server: 172.64.68.89
-      skip-cert-verify: true
+    - alpn:
+        - h3
+      client-fingerprint: unsafe
+      encryption: none
+      name: "\U0001F1FA\U0001F1F8US_1|2.5MB/s"
+      network: xhttp
+      port: "443"
+      server: 188.114.98.0
+      servername: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
       tls: true
-      type: http
-    - name: "\U0001F1E8\U0001F1EDCH_1|2.2MB/s|K001-260618"
-      password: ""
-      port: 9443
-      server: 149.88.27.33
-      skip-cert-verify: true
-      sub_tag: K001-260618
-      tls: true
-      type: http
+      type: vless
       udp: true
-      username: ""
-      x-toolall-mihomo: true
+      uuid: 03e379c4-3598-4741-a67f-3736b5c394d0
+      xhttp-opts:
+        host: y3.20260721-17bd-4f96-bd76-6bc5ef00a26e.ccwu.cc
+        mode: auto
+        path: /8cmzT1ynu031eIgNw
+      xudp: true
+    - client-fingerprint: chrome
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1EA\U0001F1F8ES_1|773KB/s"
+      network: tcp
+      port: "25330"
+      reality-opts:
+        public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+        short-id: d5ecb7f638c7d229
+      server: 35752dr.es1.hopnode.icu
+      servername: 35752dr.es1.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+      xudp: true
