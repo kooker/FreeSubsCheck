@@ -1,36 +1,16 @@
 proxies:
-  - encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
-    http-opts:
-      headers:
-        Host:
-          - ajax.googleapis.com
-      method: GET
-      path:
-        - /
-    name: "\U0001F1EB\U0001F1EEFI_1|925KB/s"
-    network: http
-    port: 8880
-    server: swe4.mlbaz.ir
-    tls: false
-    type: vless
-    udp: true
-    uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
-  - alpn:
-      - http/1.1
-    client-fingerprint: android
-    name: "\U0001F1FA\U0001F1F8US_1|729KB/s"
-    network: xhttp
-    port: 443
-    server: u2.iran.kz.ci
-    tls: true
-    type: vless
-    udp: true
-    uuid: cb08b754-0f7b-40ed-9be0-c4ef00e814eb
-    xhttp-opts:
-      host: u2.iran.kz.ci
-      mode: auto
-      path: /dHDYcThDj41G04x5009
-    servername: u2.iran.kz.ci
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1F7\U0001F1FARU_1|2.2MB/s"
+    obfs: ''
+    obfs-password: ''
+    password: 41edb44c8e
+    port: 11592
+    server: 103.88.243.142
+    skip-cert-verify: true
+    sni: srv-17e124.21freedom.net
+    type: hysteria2
+    up: ''
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
