@@ -1,46 +1,41 @@
 proxies:
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: "\U0001F1F9\U0001F1F7TR_1|1.2MB/s"
+    - name: "\U0001F1E8\U0001F1EDCH_1|855KB/s|K001-260618"
+      port: 9443
+      server: 149.88.27.33
+      skip-cert-verify: true
+      sub_tag: K001-260618
+      tls: true
+      type: http
+      udp: true
+      x-toolall-mihomo: true
+    - name: "\U0001F1E7\U0001F1E6BA_1|594KB/s|P002-260618"
+      password: None
+      port: 9443
+      server: 185.164.35.16
+      skip-cert-verify: true
+      sub_tag: P002-260618
+      tls: true
+      type: http
+      udp: true
+      x-toolall-mihomo: true
+    - name: "\U0001F1E7\U0001F1EABE_1|1.1MB/s"
       port: 443
-      reality-opts:
-        public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-        short-id: 35743ad235e9b7aa
-      server: 79.182.72.146
-      servername: 6eceedt.tr2.safetunn.shop
-      skip-cert-verify: false
-      sni: 6eceedt.tr2.safetunn.shop
+      server: 146.70.123.98
+      skip-cert-verify: true
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: 45e66283-51ea-4184-8104-bef27b73b989
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: "\U0001F1F9\U0001F1F7TR_2|1.3MB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_1|602KB/s"
       port: 443
-      reality-opts:
-        public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-        short-id: 35743ad235e9b7aa
-      server: 6eceedt.tr2.safetunn.shop
-      servername: 6eceedt.tr2.safetunn.shop
-      skip-cert-verify: false
-      sni: 6eceedt.tr2.safetunn.shop
+      server: 149.36.51.129
+      skip-cert-verify: true
       tls: true
-      type: vless
+      type: http
       udp: true
-      uuid: 45e66283-51ea-4184-8104-bef27b73b989
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: "\U0001F1F9\U0001F1F7TR_3|606KB/s"
-      network: tcp
-      port: "443"
-      reality-opts:
-        public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-        short-id: 35743ad235e9b7aa
-      server: 79.182.72.146
-      servername: 6eceedt.tr2.safetunn.shop
-      tls: true
-      type: vless
-      udp: true
-      uuid: 45e66283-51ea-4184-8104-bef27b73b989
-      xudp: true
+    - name: "\U0001F1F9\U0001F1EDTH_1|1.8MB/s"
+      password: VAwyJQX0iKMJiyCw5UVK9wGH
+      port: "42000"
+      server: 103.14.164.30
+      skip-cert-verify: true
+      type: socks5
+      username: route164JIa2CBPxfy
