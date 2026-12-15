@@ -1,21 +1,15 @@
 proxies:
-    - fingerprint: ""
-      name: "\U0001F1F9\U0001F1FCTW_1|563KB/s"
-      password: 2902c46c8493
+    - alpn:
+        - h2
+      client-fingerprint: firefox
+      name: "\U0001F1F3\U0001F1F1NL_1|1.0MB/s"
+      network: xhttp
       port: "443"
-      server: er8u54dh.df6h451rh.xin
-      skip-cert-verify: true
-      sni: px.ads.linkedin.com
-      type: anytls
+      server: api.ferrin.uk
+      servername: 96c7d0b7.ferrin.uk
+      tls: true
+      type: vless
       udp: true
-      username: 2902c46c8493
-    - client-fingerprint: chrome
-      name: "\U0001F1ED\U0001F1F0HK_1|2.8MB/s"
-      network: tcp
-      password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-      port: "27120"
-      server: f01.fzvip1.com
-      skip-cert-verify: true
-      sni: www.biliimg.com
-      type: trojan
-      udp: true
+      uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+      xhttp-opts: {}
+      xudp: true
