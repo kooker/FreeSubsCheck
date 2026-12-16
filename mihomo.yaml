@@ -1,18 +1,380 @@
 proxies:
-  - alpn:
-      - h2
-    client-fingerprint: firefox
-    name: "\U0001F1F3\U0001F1F1NL_1|1.0MB/s"
+  - name: "\U0001F1EC\U0001F1E7GB_1|2.2MB/s"
+    port: 443
+    server: 212.102.63.31
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8US_1|1.8MB/s"
+    port: 443
+    server: 172.64.69.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: "\U0001F1FA\U0001F1F8US_2|1.8MB/s"
+    port: 443
+    server: 172.64.68.89
+    skip-cert-verify: true
+    tls: true
+    type: http
+    udp: true
+  - name: "\U0001F1E7\U0001F1E6BA_1|2.1MB/s|P002-260618"
+    password: None
+    port: 9443
+    server: 185.164.35.16
+    skip-cert-verify: true
+    sub_tag: P002-260618
+    tls: true
+    type: http
+    udp: true
+    x-toolall-mihomo: true
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1F3\U0001F1F1NL_1|1.7MB/s"
     network: xhttp
     port: 443
-    server: api.ferrin.uk
+    server: 201.34.142.108
     tls: true
     type: vless
     udp: true
-    uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
-    xhttp-opts: {}
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    xhttp-opts:
+      mode: auto
+      path: /assets/nlrelay01/
     xudp: true
-    servername: 96c7d0b7.ferrin.uk
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1F3\U0001F1F1NL_2|1.7MB/s"
+    network: xhttp
+    port: 443
+    server: 201.34.142.108
+    tls: true
+    type: vless
+    udp: true
+    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+    xhttp-opts:
+      mode: auto
+      path: /assets/nlrelay01/
+    xudp: true
+    servername: 201.34.142.108
+  - name: "\U0001F1F9\U0001F1EDTH_1|1.3MB/s"
+    password: 1pB7HV6u
+    port: 42000
+    server: 151.246.109.158
+    skip-cert-verify: true
+    type: socks5
+    username: AJ3d9gJw
+  - name: "\U0001F1F9\U0001F1EDTH_2|982KB/s"
+    password: 1pB7HV6u
+    port: 42000
+    server: 151.246.109.86
+    skip-cert-verify: true
+    type: socks5
+    username: AJ3d9gJw
+  - name: "\U0001F1F8\U0001F1ECSG_1|1.1MB/s"
+    password: c0a34a
+    port: 62000
+    server: 66.80.2.252
+    skip-cert-verify: true
+    type: socks5
+    username: usereb7d
+  - name: "\U0001F1F9\U0001F1EDTH_3|4.2MB/s"
+    password: VAwyJQX0iKMJiyCw5UVK9wGH
+    port: 42000
+    server: 103.14.164.30
+    skip-cert-verify: true
+    type: socks5
+    username: route164JIa2CBPxfy
+  - name: "\U0001F1F2\U0001F1FDMX_1|1001KB/s"
+    password: KsPAxZGn
+    port: 42000
+    server: 94.194.166.52
+    skip-cert-verify: true
+    type: socks5
+    username: userLRgK
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1FA\U0001F1F8US_3|2.0MB/s"
+    network: ws
+    port: 8443
+    server: www.visa.com.sg
+    tls: true
+    type: vless
+    udp: true
+    uuid: 1753c03f-39c4-4bf2-ae83-38e90c847e8e
+    ws-opts:
+      headers:
+        Host: ydyg0908.mynameiszt.eu.org
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+          Gecko) Chrome/48.0.2564.109 Safari/537.36
+      path: /
+      early-data-header-name: Sec-WebSocket-Protocol
+      max-early-data: 2560
+    xudp: true
+    servername: ydyg0908.mynameiszt.eu.org
+  - name: "\U0001F1F9\U0001F1EDTH_4|2.2MB/s"
+    password: YlRoWvE0dL_cUqS94wPeKnA4
+    port: 62000
+    server: 87.84.49.206
+    skip-cert-verify: true
+    type: socks5
+    username: ks878449260d
+  - name: "\U0001F1F9\U0001F1EDTH_5|1.9MB/s"
+    password: YlRoWvE0dL_cUqS94wPeKnA4
+    port: 62000
+    server: 87.84.49.140
+    skip-cert-verify: true
+    type: socks5
+    username: ks878449260d
+  - client-fingerprint: chrome
+    grpc-opts:
+      grpc-service-name: 929bd1552ca3
+    name: "\U0001F1F3\U0001F1F1NL_3|1.4MB/s"
+    network: grpc
+    port: 443
+    reality-opts:
+      public-key: i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ
+      short-id: "fc8e5fe34703dbb7"
+    server: 164.5.225.144
+    tls: true
+    type: vless
+    udp: true
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    xudp: true
+    servername: a5f590g.nl9.hopnode.icu
+  - name: "\U0001F1F9\U0001F1EDTH_6|3.9MB/s"
+    password: 7b2958
+    port: 42000
+    server: 103.13.213.185
+    skip-cert-verify: true
+    type: socks5
+    username: usercd7b
+  - name: "\U0001F1FB\U0001F1F3VN_1|2.9MB/s"
+    password: jHsK2gqs
+    port: 62000
+    server: 103.184.113.84
+    skip-cert-verify: true
+    type: socks5
+    username: qT46DZLv
+  - name: "\U0001F1F9\U0001F1EDTH_7|921KB/s"
+    password: wj2sNvDu
+    port: 62000
+    server: 45.201.39.74
+    skip-cert-verify: true
+    type: socks5
+    username: y2stTQnf
+  - name: "\U0001F1F2\U0001F1FDMX_2|1.4MB/s"
+    password: DJy1T0dt
+    port: 42000
+    server: 144.225.47.82
+    skip-cert-verify: true
+    type: socks5
+    username: Tek2x6av
+  - alpn:
+      - h3
+    client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1E8\U0001F1E6CA_1|1.2MB/s"
+    network: xhttp
+    port: 443
+    server: ch2-8.00000065.kdns.fr
+    tls: true
+    type: vless
+    udp: true
+    uuid: 08e0fcf7-5509-4bc8-8dce-d491bf1739f2
+    xhttp-opts:
+      host: ch2-8.00000065.kdns.fr
+      mode: auto
+      path: /ehf7e9IoiN0MaEwU2IJ0Tclq17
+    xudp: true
+    servername: ch2-8.00000065.kdns.fr
+  - client-fingerprint: firefox
+    name: "\U0001F1F3\U0001F1F1NL_4|613KB/s"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: "e1fe01eaac657173"
+    server: 13.141.51.162
+    tls: true
+    type: vless
+    udp: true
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    servername: 55661dt.nl9.hopnode.icu
+  - name: "\U0001F1FB\U0001F1F3VN_2|2.9MB/s"
+    password: jHsK2gqs
+    port: 62000
+    server: 103.184.113.236
+    skip-cert-verify: true
+    type: socks5
+    username: qT46DZLv
+  - name: "\U0001F1F9\U0001F1EDTH_8|2.6MB/s"
+    password: VAwyJQX0iKMJiyCw5UVK9wGH
+    port: 42000
+    server: 103.14.164.202
+    skip-cert-verify: true
+    type: socks5
+    username: route164JIa2CBPxfy
+  - name: "\U0001F1F2\U0001F1FDMX_3|1.1MB/s"
+    password: DJy1T0dt
+    port: 42000
+    server: 144.225.47.8
+    skip-cert-verify: true
+    type: socks5
+    username: Tek2x6av
+  - client-fingerprint: firefox
+    encryption: none
+    name: "\U0001F1F3\U0001F1F1NL_5|839KB/s"
+    network: xhttp
+    port: 443
+    reality-opts:
+      public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
+      short-id: "316b961d2852d759"
+    server: 164.5.225.144
+    tls: true
+    type: vless
+    udp: true
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    xhttp-opts:
+      path: /62dd00a41072
+    xudp: true
+    servername: ba59b8x.nl9.hopnode.icu
+  - name: "\U0001F1FB\U0001F1F3VN_3|2.1MB/s"
+    password: jHsK2gqs
+    port: 62000
+    server: 103.184.113.190
+    skip-cert-verify: true
+    type: socks5
+    username: qT46DZLv
+  - client-fingerprint: firefox
+    name: "\U0001F1F3\U0001F1F1NL_6|726KB/s"
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+      short-id: "e1fe01eaac657173"
+    server: 164.5.225.125
+    tls: true
+    type: vless
+    udp: true
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    servername: 55661dt.nl9.hopnode.icu
+  - name: "\U0001F1F9\U0001F1EDTH_9|2.2MB/s"
+    password: VAwyJQX0iKMJiyCw5UVK9wGH
+    port: 42000
+    server: 103.14.164.126
+    skip-cert-verify: true
+    type: socks5
+    username: route164JIa2CBPxfy
+  - alpn:
+      - h2
+    client-fingerprint: qq
+    grpc-opts:
+      grpc-service-name: lqf494l6wg00q71y
+    name: "\U0001F1F3\U0001F1F1NL_7|1.5MB/s"
+    network: grpc
+    port: 443
+    server: 187.55.160.3
+    tls: true
+    type: vless
+    udp: true
+    uuid: beba0174-8eaa-4061-b1db-ef1481a9b296
+    xudp: true
+    servername: heron-glade.cdn.cachefleet.com
+  - alpn:
+      - h3
+    auth_str: dongtaiwang.com
+    down: '55'
+    name: "\U0001F1FA\U0001F1F8US_4|679KB/s"
+    obfs: ''
+    port: 11008
+    protocol: ''
+    server: 38.6.222.132
+    skip-cert-verify: true
+    sni: bing.com
+    type: hysteria
+    up: '11'
+    auth-str: dongtaiwang.com
+  - name: "\U0001F1FB\U0001F1F3VN_4|4.3MB/s"
+    password: 480w0Yy4
+    port: 62000
+    server: 221.133.22.51
+    skip-cert-verify: true
+    type: socks5
+    username: KUs4xRXd
+  - name: "\U0001F1F9\U0001F1EDTH_10|730KB/s"
+    password: '-D3s0GRfhYcd9Z4vaBy04ina'
+    port: 62000
+    server: 87.83.236.186
+    skip-cert-verify: true
+    type: socks5
+    username: ks8783236c597
+  - name: "\U0001F1F9\U0001F1EDTH_11|1.2MB/s"
+    password: zdnivBaI
+    port: 62000
+    server: 109.66.136.194
+    skip-cert-verify: true
+    type: socks5
+    username: r3ZzP8WW
+  - alpn:
+      - http/1.1
+    client-fingerprint: edge
+    flow: xtls-rprx-vision
+    name: "\U0001F1EC\U0001F1E7GB_2|606KB/s"
+    network: tcp
+    port: 443
+    server: 168.113.187.116
+    tls: true
+    type: vless
+    udp: true
+    uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
+    xudp: true
+    servername: files.vpvi.store
+  - name: "\U0001F1F9\U0001F1EDTH_12|999KB/s"
+    password: wJEDdr08
+    port: 42000
+    server: 102.129.139.224
+    skip-cert-verify: true
+    type: socks5
+    username: 6ymFhLgB
+  - name: "\U0001F1F9\U0001F1EDTH_13|997KB/s"
+    password: wj2sNvDu
+    port: 62000
+    server: 45.201.36.125
+    skip-cert-verify: true
+    type: socks5
+    username: y2stTQnf
+  - name: "\U0001F1F9\U0001F1EDTH_14|1.6MB/s"
+    password: fAgE2jqK
+    port: 42000
+    server: 151.246.108.69
+    skip-cert-verify: true
+    type: socks5
+    username: h87527jJ
+  - encryption: mlkem768x25519plus.native.0rtt.JrUeWUmM0XPAfzS5u7r1M6tz2x4klhwTaiAhfaQ1Y24
+    name: "\U0001F1E9\U0001F1EADE_1|2.0MB/s"
+    network: xhttp
+    port: 43958
+    server: 51.195.40.174
+    type: vless
+    udp: true
+    uuid: 1b4341e1-2e73-4cc2-bf0d-02f15e96dc2c
+    xhttp-opts:
+      host: www.googletagmanager.com
+      mode: auto
+      path: /
+      x-padding-bytes: 100-1000
+    xudp: true
+  - name: "\U0001F1FB\U0001F1F3VN_5|4.0MB/s"
+    password: 480w0Yy4
+    port: 62000
+    server: 221.133.22.195
+    skip-cert-verify: true
+    type: socks5
+    username: KUs4xRXd
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
