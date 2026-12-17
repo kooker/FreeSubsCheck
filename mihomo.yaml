@@ -1,67 +1,22 @@
 proxies:
   - cipher: aes-256-gcm
-    name: "\U0001F1E9\U0001F1EADE_1|1.4MB/s"
+    name: "\U0001F1E8\U0001F1E6CA_1|2.1MB/s"
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
-    server: 82.153.62.154
+    server: 178.93.212.189
     type: ss
-    udp: true
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1EB\U0001F1EEFI_1|1.2MB/s"
-    network: tcp
-    port: 1250
-    reality-opts:
-      public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-      short-id: "9b60d3"
-    server: p1real3.greewebservices.ir
-    tls: true
-    type: vless
-    udp: true
-    uuid: 2787fd1b-9ca6-4f42-ad3a-5f67f8969428
-    xudp: true
-    servername: play.googleapis.com
-  - client-fingerprint: chrome
-    flow: xtls-rprx-vision
-    name: "\U0001F1E8\U0001F1EDCH_1|636KB/s"
-    network: tcp
-    port: 52014
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: "d4b7e8c1a9f2b3e5"
-    server: 82.153.233.25
-    tls: true
-    type: vless
-    udp: true
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    xudp: true
-    servername: cloudflare.com
-  - alterId: '0'
-    cipher: auto
-    name: "\U0001F1E9\U0001F1EADE_2|1.1MB/s"
-    network: tcp
-    port: 11371
-    server: 82.153.62.96
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
-  - alterId: '0'
-    cipher: auto
-    name: "\U0001F1F8\U0001F1ECSG_1|1.1MB/s"
-    network: tcp
-    port: 1270
-    server: 158.173.142.208
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
+  - cipher: aes-256-gcm
+    name: "\U0001F1FA\U0001F1F8US_1|2.2MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 76.9.109.54
+    type: ss
+  - cipher: aes-256-gcm
+    name: "\U0001F1FA\U0001F1F8US_2|2.1MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.173.6.9
+    type: ss
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
