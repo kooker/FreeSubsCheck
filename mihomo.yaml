@@ -1,97 +1,7 @@
 proxies:
-  - client-fingerprint: chrome
-    encryption: none
-    flow: xtls-rprx-vision
-    name: "\U0001F1EB\U0001F1EEFI_1|2.2MB/s"
-    network: tcp
-    port: 443
-    reality-opts:
-      public-key: Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc
-      short-id: "c28fef206ef396db"
-    server: fi-pool-rw.hpdata.click
-    tls: true
-    type: vless
-    udp: true
-    uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
-    xudp: true
-    servername: wargaming.net
-  - encryption: mlkem768x25519plus.native.0rtt.JrUeWUmM0XPAfzS5u7r1M6tz2x4klhwTaiAhfaQ1Y24
-    name: "\U0001F1E9\U0001F1EADE_1|1.4MB/s"
-    network: xhttp
-    port: 43958
-    server: 51.195.40.174
-    type: vless
-    udp: true
-    uuid: 1b4341e1-2e73-4cc2-bf0d-02f15e96dc2c
-    xhttp-opts:
-      host: www.googletagmanager.com
-      mode: auto
-      path: /
-      x-padding-bytes: 100-1000
-    xudp: true
-  - alpn:
-      - h2
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    http-opts:
-      headers: {}
-      path:
-        - >-
-          /@OwtlaNet—@OwtlaNet—@OwtlaNet—@OwtlaNet—@OwtlaNet—@OwtlaNet—@OwtlaNet—@OwtlaNet—@OwtlaNet—@OwtlaNet—@OwtlaNet—@OwtlaNet—
-    name: "\U0001F1E9\U0001F1EADE_2|1.8MB/s"
-    network: http
-    port: 28729
-    server: uisa.sorixset.ir
-    tls: true
-    type: vless
-    udp: true
-    uuid: 39bcd21c-264f-4f9c-a137-179dfeea46bb
-    xudp: true
-    servername: OwtlaNet.sorixset.ir
-  - encryption: mlkem768x25519plus.native.0rtt.YvqML0SwYZoQtMkuTqTWZW467ie-DWmT9jaC4U6H61c
-    name: "\U0001F1E9\U0001F1EADE_3|1.5MB/s"
-    network: xhttp
-    port: 1018
-    server: 01--0-gr.napsternetx.ir
-    type: vless
-    udp: true
-    uuid: b3698779-2e63-48ed-baa3-ae96c193f78e
-    xhttp-opts:
-      host: cafeariel.ir
-      mode: stream-up
-      path: /
-    xudp: true
-  - alterId: '0'
-    cipher: auto
-    name: "\U0001F1FA\U0001F1F8US_1|891KB/s"
-    network: tcp
-    port: 11371
-    server: 173.232.182.168
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
   - alterId: 0
     cipher: auto
-    name: "\U0001F1F5\U0001F1F9PT_1|1.7MB/s"
-    network: tcp
-    port: 1270
-    server: 185.222.203.8
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1F8\U0001F1ECSG_1|2.5MB/s"
-    network: tcp
+    name: "\U0001F1F8\U0001F1ECSG_1|624KB/s"
     port: 1270
     server: 158.173.142.208
     skip-cert-verify: false
@@ -99,334 +9,134 @@ proxies:
     type: vmess
     udp: true
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
+    network: tcp
     servername: xmfhlpy.com
-  - alterId: '0'
-    cipher: auto
-    name: "\U0001F1ED\U0001F1F0HK_1|564KB/s"
-    network: ws
-    port: 443
-    server: roulette-strengthen-referral-hansen.trycloudflare.com
+  - cipher: aes-256-gcm
+    name: "\U0001F1E9\U0001F1EADE_1|1.7MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.163
     skip-cert-verify: false
-    tls: true
-    type: vmess
+    tls: false
+    type: ss
     udp: true
-    uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-    ws-opts:
-      headers:
-        Host: roulette-strengthen-referral-hansen.trycloudflare.com
-      path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-    xudp: true
-    servername: roulette-strengthen-referral-hansen.trycloudflare.com
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1F3\U0001F1F1NL_1|929KB/s"
-    network: xhttp
-    port: 443
-    server: 201.34.142.108
-    tls: true
-    type: vless
+  - cipher: aes-256-gcm
+    name: "\U0001F1E8\U0001F1EDCH_1|2.2MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.233.81
+    skip-cert-verify: false
+    tls: false
+    type: ss
     udp: true
-    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-    xhttp-opts:
-      mode: auto
-      path: /assets/nlrelay01/
-    xudp: true
-    servername: 201.34.142.108
-  - name: "\U0001F1F0\U0001F1F7KR_1|1.6MB/s"
-    password: ''
-    port: 1090
-    server: 121.169.46.116
-    skip-cert-verify: true
-    type: socks5
-    username: T2clM0QlM0Q6
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1F3\U0001F1F1NL_2|813KB/s"
-    network: xhttp
-    port: 443
-    server: 201.34.142.108
-    tls: true
-    type: vless
+  - cipher: aes-256-gcm
+    name: "\U0001F1E7\U0001F1EABE_1|2.3MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 188.191.111.39
+    skip-cert-verify: false
+    tls: false
+    type: ss
     udp: true
-    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-    xhttp-opts:
-      mode: auto
-      path: /assets/nlrelay01/
-    xudp: true
-  - alpn:
-      - h3
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1FA\U0001F1F8US_2|2.1MB/s"
-    network: xhttp
-    port: 443
-    server: h0.1xu.ccwu.cc
-    tls: true
-    type: vless
+  - cipher: aes-256-gcm
+    name: "\U0001F1E9\U0001F1EADE_2|2.0MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.154
+    skip-cert-verify: false
+    tls: false
+    type: ss
     udp: true
-    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-    xhttp-opts:
-      host: h0.1xu.ccwu.cc
-      mode: auto
-      path: /kF81GTyEIKl5kCFh9lbczbn
-    xudp: true
-    servername: h0.1xu.ccwu.cc
-  - alpn:
-      - h3
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1FA\U0001F1F8US_3|1.1MB/s"
-    network: xhttp
-    port: 443
-    server: u8.0k0.ccwu.cc
-    tls: true
-    type: vless
+  - cipher: aes-256-gcm
+    name: "\U0001F1E9\U0001F1EADE_3|2.3MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 95.177.109.37
+    skip-cert-verify: false
+    tls: false
+    type: ss
     udp: true
-    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-    xhttp-opts:
-      host: u8.0k0.ccwu.cc
-      mode: auto
-      path: /kF81GTyEIKl5kCFh9lbczbn
-    xudp: true
-    servername: u8.0k0.ccwu.cc
-  - alpn:
-      - h3
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1FA\U0001F1F8US_4|2.0MB/s"
-    network: xhttp
-    port: 443
-    server: hh.1xu.ccwu.cc
-    tls: true
-    type: vless
+  - cipher: aes-256-gcm
+    name: "\U0001F1E7\U0001F1EABE_2|2.0MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 188.191.111.49
+    skip-cert-verify: false
+    tls: false
+    type: ss
     udp: true
-    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-    xhttp-opts:
-      host: hh.1xu.ccwu.cc
-      mode: auto
-      path: /kF81GTyEIKl5kCFh9lbczbn
-    xudp: true
-    servername: hh.1xu.ccwu.cc
-  - alpn:
-      - h3
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1FA\U0001F1F8US_5|754KB/s"
-    network: xhttp
-    port: 443
-    server: u3.0k0.ccwu.cc
-    tls: true
-    type: vless
+  - cipher: aes-256-gcm
+    name: "\U0001F1E9\U0001F1EADE_4|2.0MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.136
+    skip-cert-verify: false
+    tls: false
+    type: ss
     udp: true
-    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-    xhttp-opts:
-      host: u3.0k0.ccwu.cc
-      mode: auto
-      path: /kF81GTyEIKl5kCFh9lbczbn
-    xudp: true
-    servername: u3.0k0.ccwu.cc
-  - alpn:
-      - h3
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1FA\U0001F1F8US_6|785KB/s"
-    network: xhttp
-    port: 443
-    server: h2.1xu.ccwu.cc
-    tls: true
-    type: vless
+  - cipher: aes-256-gcm
+    name: "\U0001F1FA\U0001F1F8US_1|567KB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 173.232.182.117
+    skip-cert-verify: false
+    tls: false
+    type: ss
     udp: true
-    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-    xhttp-opts:
-      host: h2.1xu.ccwu.cc
-      mode: auto
-      path: /kF81GTyEIKl5kCFh9lbczbn
-    xudp: true
-    servername: h2.1xu.ccwu.cc
-  - alpn:
-      - h3
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1FA\U0001F1F8US_7|652KB/s"
-    network: xhttp
-    port: 443
-    server: u4.0k0.ccwu.cc
-    tls: true
-    type: vless
+  - cipher: aes-256-gcm
+    name: "\U0001F1E9\U0001F1EADE_5|2.5MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.9
+    skip-cert-verify: false
+    tls: false
+    type: ss
     udp: true
-    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-    xhttp-opts:
-      host: u4.0k0.ccwu.cc
-      mode: auto
-      path: /kF81GTyEIKl5kCFh9lbczbn
-    xudp: true
-    servername: u4.0k0.ccwu.cc
-  - name: "\U0001F1F9\U0001F1EDTH_1|939KB/s"
-    password: 1pB7HV6u
-    port: 42000
-    server: 151.246.109.158
-    skip-cert-verify: true
-    type: socks5
-    username: AJ3d9gJw
-  - name: "\U0001F1F8\U0001F1ECSG_2|1.1MB/s"
-    password: c0a34a
-    port: 62000
-    server: 66.80.2.252
-    skip-cert-verify: true
-    type: socks5
-    username: usereb7d
-  - name: "\U0001F1F9\U0001F1EDTH_2|2.7MB/s"
-    password: VAwyJQX0iKMJiyCw5UVK9wGH
-    port: 42000
-    server: 103.14.164.30
-    skip-cert-verify: true
-    type: socks5
-    username: route164JIa2CBPxfy
-  - name: "\U0001F1F9\U0001F1EDTH_3|1.1MB/s"
-    password: YlRoWvE0dL_cUqS94wPeKnA4
-    port: 62000
-    server: 87.84.49.140
-    skip-cert-verify: true
-    type: socks5
-    username: ks878449260d
-  - name: "\U0001F1F9\U0001F1EDTH_4|1.6MB/s"
-    password: wj2sNvDu
-    port: 62000
-    server: 45.201.39.74
-    skip-cert-verify: true
-    type: socks5
-    username: y2stTQnf
-  - name: "\U0001F1EB\U0001F1F7FR_1|616KB/s"
-    password: Zn5mR7vA
-    port: 42000
-    server: 144.56.22.78
-    skip-cert-verify: true
-    type: socks5
-    username: L8wP3kQx
-  - name: "\U0001F1F9\U0001F1EDTH_5|1.8MB/s"
-    password: YlRoWvE0dL_cUqS94wPeKnA4
-    port: 62000
-    server: 87.84.49.206
-    skip-cert-verify: true
-    type: socks5
-    username: ks878449260d
-  - name: "\U0001F1FB\U0001F1F3VN_1|1.7MB/s"
-    password: 480w0Yy4
-    port: 62000
-    server: 221.133.22.51
-    skip-cert-verify: true
-    type: socks5
-    username: KUs4xRXd
-  - name: "\U0001F1F9\U0001F1EDTH_6|2.0MB/s"
-    password: 7b2958
-    port: 42000
-    server: 103.13.213.185
-    skip-cert-verify: true
-    type: socks5
-    username: usercd7b
-  - name: "\U0001F1F9\U0001F1EDTH_7|936KB/s"
-    password: zdnivBaI
-    port: 62000
-    server: 109.66.136.35
-    skip-cert-verify: true
-    type: socks5
-    username: r3ZzP8WW
-  - name: "\U0001F1F9\U0001F1EDTH_8|571KB/s"
-    password: Ksnervw2
-    port: 42000
-    server: 87.81.70.250
-    skip-cert-verify: true
-    type: socks5
-    username: user2523
-  - alpn:
-      - h3
-    client-fingerprint: unsafe
-    encryption: none
-    name: "\U0001F1FA\U0001F1F8US_8|1016KB/s"
-    network: xhttp
-    port: 443
-    server: 188.114.98.0
-    tls: true
-    type: vless
+  - cipher: aes-256-gcm
+    name: "\U0001F1E9\U0001F1EADE_6|2.2MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.62.117
+    skip-cert-verify: false
+    tls: false
+    type: ss
     udp: true
-    uuid: ca1c6afd-ec5c-4784-a1c8-9730b9b8d745
-    xhttp-opts:
-      host: h3.1xu.ccwu.cc
-      mode: auto
-      path: /kF81GTyEIKl5kCFh9lbczbn
-    xudp: true
-    servername: h3.1xu.ccwu.cc
-  - name: "\U0001F1F9\U0001F1EDTH_9|1021KB/s"
-    password: KsySvCAP
-    port: 42000
-    server: 82.47.154.22
-    skip-cert-verify: true
-    type: socks5
-    username: userMGEj
-  - name: "\U0001F1FB\U0001F1F3VN_2|1.1MB/s"
-    password: jHsK2gqs
-    port: 62000
-    server: 103.184.113.236
-    skip-cert-verify: true
-    type: socks5
-    username: qT46DZLv
-  - name: "\U0001F1F9\U0001F1EDTH_10|1.6MB/s"
-    password: '-D3s0GRfhYcd9Z4vaBy04ina'
-    port: 62000
-    server: 87.83.236.228
-    skip-cert-verify: true
-    type: socks5
-    username: ks8783236c597
-  - name: "\U0001F1F9\U0001F1EDTH_11|4.8MB/s"
-    password: VAwyJQX0iKMJiyCw5UVK9wGH
-    port: 42000
-    server: 103.14.164.202
-    skip-cert-verify: true
-    type: socks5
-    username: route164JIa2CBPxfy
-  - name: "\U0001F1F9\U0001F1EDTH_12|636KB/s"
-    password: Ks4Iab43
-    port: 42000
-    server: 82.47.152.174
-    skip-cert-verify: true
-    type: socks5
-    username: userLjVB
-  - alpn:
-      - h3
-    auth_str: dongtaiwang.com
-    down: '55'
-    name: "\U0001F1FA\U0001F1F8US_9|839KB/s"
-    obfs: ''
-    port: 11008
-    protocol: ''
-    server: 38.6.222.131
-    skip-cert-verify: true
-    sni: bing.com
-    type: hysteria
-    up: '11'
-    auth-str: dongtaiwang.com
-  - name: "\U0001F1F9\U0001F1EDTH_13|1.0MB/s"
-    password: wJEDdr08
-    port: 42000
-    server: 102.129.139.224
-    skip-cert-verify: true
-    type: socks5
-    username: 6ymFhLgB
-  - name: "\U0001F1F9\U0001F1EDTH_14|1.8MB/s"
-    password: fAgE2jqK
-    port: 42000
-    server: 151.246.108.69
-    skip-cert-verify: true
-    type: socks5
-    username: h87527jJ
-  - name: "\U0001F1FB\U0001F1F3VN_3|2.1MB/s"
-    password: 480w0Yy4
-    port: 62000
-    server: 221.133.22.195
-    skip-cert-verify: true
-    type: socks5
-    username: KUs4xRXd
+  - cipher: aes-256-gcm
+    name: "\U0001F1F8\U0001F1ECSG_2|2.6MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.173.142.209
+    skip-cert-verify: false
+    tls: false
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1F8\U0001F1ECSG_3|716KB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 158.173.142.9
+    skip-cert-verify: false
+    tls: false
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1FA\U0001F1F8US_2|905KB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 76.9.109.9
+    skip-cert-verify: false
+    tls: false
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: "\U0001F1E8\U0001F1EDCH_2|2.2MB/s"
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 82.153.233.63
+    skip-cert-verify: false
+    tls: false
+    type: ss
+    udp: true
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
