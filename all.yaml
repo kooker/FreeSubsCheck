@@ -1,36 +1,36 @@
 proxies:
     - cipher: aes-256-gcm
-      name: "\U0001F1FA\U0001F1F8US_1|819KB/s"
+      name: "\U0001F1FA\U0001F1F8US_1|2.5MB/s"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
       server: 40.27.216.9
       type: ss
     - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_1|588KB/s"
+      name: "\U0001F1E9\U0001F1EADE_1|2.5MB/s"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
       server: 82.153.62.163
       type: ss
     - cipher: aes-256-gcm
-      name: "\U0001F1F8\U0001F1ECSG_1|2.2MB/s"
+      name: "\U0001F1F8\U0001F1ECSG_1|651KB/s"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
       server: 158.173.142.9
       type: ss
     - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_2|2.1MB/s"
+      name: "\U0001F1E9\U0001F1EADE_2|2.6MB/s"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
       server: 82.153.62.190
       type: ss
     - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_3|1.6MB/s"
+      name: "\U0001F1E9\U0001F1EADE_3|2.7MB/s"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
       server: 82.153.62.108
       type: ss
     - cipher: aes-256-gcm
-      name: "\U0001F1EC\U0001F1E7GB_1|1.7MB/s"
+      name: "\U0001F1EC\U0001F1E7GB_1|2.2MB/s"
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
       server: 158.173.134.9
