@@ -1,55 +1,23 @@
 proxies:
-    - cipher: aes-256-gcm
-      name: "\U0001F1E7\U0001F1EABE_1|632KB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 188.191.111.39
-      skip-cert-verify: true
-      tls: false
-      type: ss
+    - multiplexing: MULTIPLEXING_LOW
+      name: "\U0001F1F2\U0001F1FEMY_1|1.7MB/s"
+      password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
+      port: 9031
+      server: hcuvjkl.pmxu.net
+      transport: TCP
+      type: mieru
       udp: true
-    - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_1|539KB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 82.153.62.163
+      username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
+    - alpn:
+        - h3
+      auth-str: dongtaiwang.com
+      down: "55"
+      name: "\U0001F1EB\U0001F1F7FR_1|514KB/s"
+      port: 36699
+      protocol: udp
+      server: 163.172.117.163
       skip-cert-verify: true
-      tls: false
-      type: ss
+      type: hysteria
       udp: true
-    - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_2|573KB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 82.153.62.190
-      skip-cert-verify: true
-      tls: false
-      type: ss
-      udp: true
-    - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_3|609KB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 82.153.62.154
-      skip-cert-verify: true
-      tls: false
-      type: ss
-      udp: true
-    - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_4|656KB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 82.153.62.108
-      skip-cert-verify: true
-      tls: false
-      type: ss
-      udp: true
-    - cipher: aes-256-gcm
-      name: "\U0001F1E9\U0001F1EADE_5|563KB/s"
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 82.153.62.27
-      skip-cert-verify: true
-      tls: false
-      type: ss
-      udp: true
+      up: "11"
+      x-toolall-mihomo: true
