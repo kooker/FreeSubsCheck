@@ -1,451 +1,263 @@
 proxies:
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1EE\U0001F1F9IT_1|2.9MB/s"
-    obfs: salamander
-    obfs-password: 38db7215428a2328ac66f512b3782c7d
-    password: 28b48446ccb714a831ed40b9dbd845e9
-    port: 52446
-    server: 104.105.95.253
+  - name: "\U0001F1F8\U0001F1ECSG_1|1016KB/s"
+    password: ''
+    port: 9443
+    server: 149.88.99.209
     skip-cert-verify: true
-    sni: api.push.apple.com
-    type: hysteria2
-    up: ''
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1E9\U0001F1EADE_1|2.1MB/s"
-    network: tcp
-    port: 1270
-    server: 82.153.62.189
-    skip-cert-verify: false
     tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
-  - client-fingerprint: chrome
-    encryption: none
-    flow: xtls-rprx-vision
-    name: "\U0001F1E9\U0001F1EADE_2|1.3MB/s"
-    network: tcp
+    type: http
+    username: ''
+  - name: "\U0001F1E9\U0001F1EADE_1|1.8MB/s"
+    password: None
     port: 443
-    reality-opts:
-      public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-      short-id: "eb3f70d5c2adb308"
-    server: 170.62.194.103
+    server: 149.36.50.1
+    skip-cert-verify: true
     tls: true
-    type: vless
-    udp: true
-    uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-    xudp: true
-    servername: anytype.io
-  - client-fingerprint: chrome
-    name: "\U0001F1F3\U0001F1F1NL_1|1.3MB/s"
-    network: tcp
+    type: http
+    username: ''
+  - name: "\U0001F1F3\U0001F1F1NL_1|1.4MB/s"
+    password: ''
     port: 443
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: "e1fe01eaac657173"
-    server: 164.5.225.144
+    server: 149.36.51.129
+    skip-cert-verify: true
     tls: true
-    type: vless
-    udp: true
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    servername: 55661dt.nl9.hopnode.icu
-  - client-fingerprint: firefox
-    encryption: none
-    name: "\U0001F1F3\U0001F1F1NL_2|2.1MB/s"
-    network: tcp
+    type: http
+    username: ''
+  - name: "\U0001F1F3\U0001F1F1NL_2|1.8MB/s"
+    password: ''
+    port: 9002
+    server: 84.17.47.124
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1E8\U0001F1FFCZ_1|1.2MB/s"
+    password: ''
     port: 443
-    reality-opts:
-      public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-      short-id: "e1fe01eaac657173"
-    server: 13.141.51.162
+    server: 185.216.35.66
+    skip-cert-verify: true
     tls: true
-    type: vless
-    udp: true
-    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-    xudp: true
-    servername: 55661dt.nl9.hopnode.icu
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1FA\U0001F1F8US_1|907KB/s"
-    network: ws
-    port: 2087
-    server: 104.17.136.102
+    type: http
+    username: ''
+  - name: "\U0001F1F7\U0001F1F4RO_1|2.1MB/s"
+    password: ''
+    port: 9002
+    server: 193.176.84.27
+    skip-cert-verify: true
     tls: true
-    type: vless
-    udp: true
-    uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-    ws-opts:
-      headers:
-        Host: rezanoori4295.pages.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/53.0.2785.143 Safari/537.36
-      path: /
-    xudp: true
-    servername: rezanoori4295.pages.dev
-  - name: "\U0001F1F9\U0001F1EDTH_1|2.7MB/s"
-    password: wj2sNvDu
-    port: 62000
-    server: 45.201.36.125
+    type: http
+    username: ''
+  - name: "\U0001F1F7\U0001F1F4RO_2|2.0MB/s"
+    password: ''
+    port: 9002
+    server: 193.176.84.34
     skip-cert-verify: true
-    type: socks5
-    username: y2stTQnf
-  - name: "\U0001F1F9\U0001F1EDTH_2|2.2MB/s"
-    password: wj2sNvDu
-    port: 62000
-    server: 45.201.39.74
-    skip-cert-verify: true
-    type: socks5
-    username: y2stTQnf
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1EB\U0001F1F7FR_1|2.1MB/s"
-    network: ws
-    port: 443
-    server: 147.90.14.132
     tls: true
-    type: vless
-    udp: true
-    uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-    ws-opts:
-      headers:
-        Host: app-base-njw3ky.pages.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/66.0.3359.139 Safari/537.36
-      path: '/ws?ip=147.90.14.132:443'
-    xudp: true
-    servername: app-base-njw3ky.pages.dev
-  - name: "\U0001F1F5\U0001F1EDPH_1|548KB/s"
-    password: jpmqsctc
-    port: 42000
-    server: 103.18.230.166
+    type: http
+    username: ''
+  - name: "\U0001F1E7\U0001F1E6BA_1|1.5MB/s"
+    password: None
+    port: 9443
+    server: 185.164.35.16
     skip-cert-verify: true
-    type: socks5
-    username: um3v8zkl
-  - name: "\U0001F1F9\U0001F1EDTH_3|1.2MB/s"
-    password: KT5hiU8o
-    port: 42000
-    server: 104.234.70.82
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F7\U0001F1F4RO_3|2.0MB/s"
+    password: ''
+    port: 9002
+    server: 193.176.84.25
     skip-cert-verify: true
-    type: socks5
-    username: rnt2L4XO
-  - name: "\U0001F1F9\U0001F1EDTH_4|2.9MB/s"
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F3\U0001F1F1NL_3|1.4MB/s"
+    password: 'null'
+    port: 9002
+    server: 84.17.47.123
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: 'null'
+  - name: "\U0001F1EA\U0001F1E8EC_1|680KB/s"
+    password: ''
+    port: 9443
+    server: 38.165.231.71
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F9\U0001F1EDTH_1|773KB/s"
     password: YlRoWvE0dL_cUqS94wPeKnA4
     port: 62000
     server: 87.84.49.140
     skip-cert-verify: true
     type: socks5
     username: ks878449260d
-  - name: "\U0001F1F8\U0001F1ECSG_1|2.0MB/s"
-    password: c0a34a
-    port: 62000
-    server: 66.80.2.252
-    skip-cert-verify: true
-    type: socks5
-    username: usereb7d
-  - name: "\U0001F1F9\U0001F1EDTH_5|816KB/s"
-    password: 1pB7HV6u
-    port: 42000
-    server: 151.246.109.158
-    skip-cert-verify: true
-    type: socks5
-    username: AJ3d9gJw
-  - alpn:
-      - http/1.1
-    client-fingerprint: chrome
-    name: "\U0001F1FA\U0001F1F8US_2|1.3MB/s"
-    network: ws
-    password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-    port: 8443
-    server: 108.62.160.192
-    skip-cert-verify: true
-    sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-    type: trojan
-    udp: true
-    ws-opts:
-      headers:
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
-          Chrome/46.0.2490.71 Safari/537.36
-      path: /tr/xgIpW572ghv1vWk0aW9
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
-  - client-fingerprint: chrome
-    name: "\U0001F1FA\U0001F1F8US_3|1.6MB/s"
-    network: ws
-    password: 'e7TTceggMwUMg+aFN:F4'
-    port: 443
-    server: 172.66.47.18
-    skip-cert-verify: false
-    sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
-    type: trojan
-    udp: true
-    ws-opts:
-      headers:
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/58.0.3029.110 Safari/537.36
-      path: /tr/SIeRkg2QvR2Zcpu0SeEMow
-      early-data-header-name: Sec-WebSocket-Protocol
-      max-early-data: 2560
-  - client-fingerprint: chrome
-    encryption: none
-    name: "\U0001F1E6\U0001F1F9AT_1|2.0MB/s"
-    network: ws
-    port: 443
-    server: 159.195.248.130
-    tls: true
-    type: vless
-    udp: true
-    uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-    ws-opts:
-      headers:
-        Host: tvvtvtv.pages.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
-          Gecko) Chrome/35.0.1916.153 Safari/537.36
-      path: /
-    xudp: true
-    servername: tvvtvtv.pages.dev
-  - name: "\U0001F1F9\U0001F1EDTH_6|3.3MB/s"
-    password: YlRoWvE0dL_cUqS94wPeKnA4
-    port: 62000
-    server: 87.84.49.206
-    skip-cert-verify: true
-    type: socks5
-    username: ks878449260d
-  - name: "\U0001F1FB\U0001F1F3VN_1|2.1MB/s"
-    password: 480w0Yy4
-    port: 62000
-    server: 221.133.22.51
-    skip-cert-verify: true
-    type: socks5
-    username: KUs4xRXd
-  - name: "\U0001F1F9\U0001F1EDTH_7|2.3MB/s"
-    password: '-D3s0GRfhYcd9Z4vaBy04ina'
-    port: 62000
-    server: 87.83.236.186
-    skip-cert-verify: true
-    type: socks5
-    username: ks8783236c597
-  - name: "\U0001F1EE\U0001F1E9ID_1|1.9MB/s"
-    password: APJ7RmY9
-    port: 62000
-    server: 202.155.99.119
-    skip-cert-verify: true
-    type: socks5
-    username: gebHTLF6
-  - name: "\U0001F1F9\U0001F1EDTH_8|1.4MB/s"
-    password: ao3W5ZML
-    port: 42000
-    server: 168.222.8.4
-    skip-cert-verify: true
-    type: socks5
-    username: JPjarpW3
-  - name: "\U0001F1F9\U0001F1EDTH_9|3.9MB/s"
-    password: 7b2958
-    port: 42000
-    server: 103.13.213.185
-    skip-cert-verify: true
-    type: socks5
-    username: usercd7b
-  - name: "\U0001F1F9\U0001F1EDTH_10|3.0MB/s"
-    password: iPCfwOuw
-    port: 62000
-    server: 109.66.135.179
-    skip-cert-verify: true
-    type: socks5
-    username: BKE6uict
-  - name: "\U0001F1EE\U0001F1E9ID_2|1.4MB/s"
-    password: APJ7RmY9
-    port: 62000
-    server: 202.155.99.222
-    skip-cert-verify: true
-    type: socks5
-    username: gebHTLF6
-  - alpn:
-      - h3
-    auth_str: dongtaiwang.com
-    down: '100'
-    name: "\U0001F1FA\U0001F1F8US_4|1.0MB/s"
-    obfs: ''
-    port: 35678
-    protocol: ''
-    server: 204.202.24.20
-    skip-cert-verify: true
-    sni: ''
-    type: hysteria
-    up: '100'
-    disable-sni: true
-    auth-str: dongtaiwang.com
-  - name: "\U0001F1F9\U0001F1EDTH_11|2.8MB/s"
-    password: KsIJdV2U
-    port: 42000
-    server: 87.81.71.89
-    skip-cert-verify: true
-    type: socks5
-    username: user9353
-  - name: "\U0001F1F9\U0001F1EDTH_12|2.9MB/s"
-    password: Ksnervw2
-    port: 42000
-    server: 87.81.70.250
-    skip-cert-verify: true
-    type: socks5
-    username: user2523
-  - alpn:
-      - h3
-    auth_str: dongtaiwang.com
-    down: '20'
-    name: "\U0001F1FA\U0001F1F8US_5|529KB/s"
-    obfs: ''
-    port: 20022
-    protocol: ''
-    server: 137.175.82.42
-    skip-cert-verify: true
-    sni: bing.com
-    type: hysteria
-    up: '20'
-    auth-str: dongtaiwang.com
-  - name: "\U0001F1F9\U0001F1EDTH_13|3.1MB/s"
-    password: YlRoWvE0dL_cUqS94wPeKnA4
-    port: 62000
-    server: 87.84.49.245
-    skip-cert-verify: true
-    type: socks5
-    username: ks878449260d
-  - name: "\U0001F1F9\U0001F1EDTH_14|1.6MB/s"
-    password: KT5hiU8o
-    port: 42000
-    server: 104.234.70.121
-    skip-cert-verify: true
-    type: socks5
-    username: rnt2L4XO
-  - name: "\U0001F1F9\U0001F1EDTH_15|1003KB/s"
-    password: KsySvCAP
-    port: 42000
-    server: 82.47.154.22
-    skip-cert-verify: true
-    type: socks5
-    username: userMGEj
-  - name: "\U0001F1FA\U0001F1F8US_6|558KB/s"
-    password: tta09q3b
-    port: 62000
-    server: 23.230.200.136
-    skip-cert-verify: true
-    type: socks5
-    username: uqywawrz
-  - alpn:
-      - h3
-    auth_str: github.com/Alvin9999-newpac/fanqiang
-    down: '20'
-    name: "\U0001F1EB\U0001F1F7FR_2|858KB/s"
-    obfs: ''
-    port: 55668
-    protocol: ''
-    server: 195.154.44.227
-    skip-cert-verify: true
-    sni: ''
-    type: hysteria
-    up: '20'
-    disable-sni: true
-    auth-str: github.com/Alvin9999-newpac/fanqiang
-  - name: "\U0001F1F9\U0001F1EDTH_16|2.4MB/s"
-    password: '-D3s0GRfhYcd9Z4vaBy04ina'
-    port: 62000
-    server: 87.83.236.160
-    skip-cert-verify: true
-    type: socks5
-    username: ks8783236c597
-  - name: "\U0001F1F9\U0001F1EDTH_17|2.3MB/s"
-    password: Ksnervw2
-    port: 42000
-    server: 87.81.70.239
-    skip-cert-verify: true
-    type: socks5
-    username: user2523
-  - name: "\U0001F1EF\U0001F1F5JP_1|2.0MB/s"
-    password: ZWCdC3C1
-    port: 42000
-    server: 103.248.150.166
-    skip-cert-verify: true
-    type: socks5
-    username: x0dM1dTw
-  - name: "\U0001F1F9\U0001F1EDTH_18|2.4MB/s"
-    password: VAwyJQX0iKMJiyCw5UVK9wGH
-    port: 42000
-    server: 103.14.164.202
-    skip-cert-verify: true
-    type: socks5
-    username: route164JIa2CBPxfy
-  - name: "\U0001F1F2\U0001F1FDMX_1|534KB/s"
-    password: DJy1T0dt
-    port: 42000
-    server: 144.225.47.8
-    skip-cert-verify: true
-    type: socks5
-    username: Tek2x6av
-  - name: "\U0001F1F9\U0001F1EDTH_19|1013KB/s"
-    password: Ks4Iab43
-    port: 42000
-    server: 82.47.152.174
-    skip-cert-verify: true
-    type: socks5
-    username: userLjVB
-  - name: "\U0001F1F9\U0001F1EDTH_20|595KB/s"
-    password: Ks4Iab43
-    port: 42000
-    server: 82.47.152.44
-    skip-cert-verify: true
-    type: socks5
-    username: userLjVB
-  - name: "\U0001F1F9\U0001F1EDTH_21|1.3MB/s"
-    password: fAgE2jqK
-    port: 42000
-    server: 151.246.108.20
-    skip-cert-verify: true
-    type: socks5
-    username: h87527jJ
-  - alpn:
-      - h3
-    auth_str: dongtaiwang.com
-    down: '55'
-    name: "\U0001F1EB\U0001F1F7FR_3|1.7MB/s"
-    obfs: ''
-    port: 24667
-    protocol: udp
-    server: 62.210.70.191
-    skip-cert-verify: true
-    sni: ''
-    type: hysteria
-    up: '11'
-    disable-sni: true
-    auth-str: dongtaiwang.com
-  - name: "\U0001F1EE\U0001F1E9ID_3|1.1MB/s"
-    password: RRWtX6XP
-    port: 62000
-    server: 203.84.138.59
-    skip-cert-verify: true
-    type: socks5
-    username: 9tcjLp2W
-  - name: "\U0001F1F9\U0001F1EDTH_22|724KB/s"
+  - name: "\U0001F1F9\U0001F1EDTH_2|4.5MB/s"
     password: VAwyJQX0iKMJiyCw5UVK9wGH
     port: 42000
     server: 103.14.164.30
     skip-cert-verify: true
     type: socks5
     username: route164JIa2CBPxfy
+  - name: "\U0001F1EE\U0001F1E9ID_1|1.4MB/s"
+    password: KzL82W3E
+    port: 62000
+    server: 198.87.102.86
+    skip-cert-verify: true
+    type: socks5
+    username: Q7rN4d2S
+  - name: "\U0001F1F7\U0001F1F4RO_4|1000KB/s"
+    password: ''
+    port: 9002
+    server: 193.176.84.20
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F5\U0001F1F9PT_1|1.4MB/s"
+    password: ''
+    port: 443
+    server: 149.22.86.14
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F7\U0001F1F4RO_5|585KB/s"
+    password: ''
+    port: 9002
+    server: 193.176.84.35
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1E7\U0001F1EABE_1|1.9MB/s"
+    password: ''
+    port: 443
+    server: 146.70.123.98
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1E9\U0001F1EADE_2|970KB/s"
+    password: ''
+    port: 9002
+    server: 158.173.154.1
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1E9\U0001F1EADE_3|1.7MB/s"
+    password: None
+    port: 9002
+    server: 158.173.154.4
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1E9\U0001F1EADE_4|612KB/s"
+    password: ''
+    port: 9002
+    server: 158.173.154.5
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1EC\U0001F1E7GB_1|1.3MB/s"
+    password: ''
+    port: 443
+    server: 212.102.63.31
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F3\U0001F1F1NL_4|1.9MB/s"
+    password: 'null'
+    port: 9002
+    server: 84.17.47.148
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: 'null'
+  - name: "\U0001F1F3\U0001F1F1NL_5|1.1MB/s"
+    password: 'null'
+    port: 9002
+    server: 84.17.47.125
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: 'null'
+  - name: "\U0001F1F3\U0001F1F1NL_6|1.4MB/s"
+    password: ''
+    port: 9002
+    server: 84.17.47.125
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F3\U0001F1F1NL_7|1015KB/s"
+    password: 'null'
+    port: 9002
+    server: 84.17.47.147
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: 'null'
+  - name: "\U0001F1F3\U0001F1F1NL_8|1.2MB/s"
+    password: None
+    port: 9002
+    server: 84.17.47.149
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F3\U0001F1F1NL_9|699KB/s"
+    password: None
+    port: 9002
+    server: 84.17.47.123
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - name: "\U0001F1F3\U0001F1F1NL_10|674KB/s"
+    password: None
+    port: 9002
+    server: 84.17.47.148
+    skip-cert-verify: true
+    tls: true
+    type: http
+    username: ''
+  - alpn:
+      - h3
+    auth-str: github.com/Alvin9999-newpac/fanqiang
+    down: '20'
+    name: "\U0001F1EB\U0001F1F7FR_1|1.1MB/s"
+    port: 55668
+    server: 195.154.44.227
+    skip-cert-verify: true
+    type: hysteria
+    up: '20'
+    x-toolall-mihomo: true
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: '100'
+    name: "\U0001F1FA\U0001F1F8US_1|1.1MB/s"
+    password: dongtaiwang.com
+    port: 35678
+    server: 204.202.24.20
+    servername: www.bing.com
+    skip-cert-verify: true
+    sni: www.bing.com
+    type: hysteria
+    up: '100'
+    x-toolall-mihomo: true
   - alpn:
       - h3
     auth_str: dongtaiwang.com
     down: '100'
-    name: "\U0001F1FA\U0001F1F8US_7|1.3MB/s"
+    name: "\U0001F1FA\U0001F1F8US_2|1.2MB/s"
     obfs: ''
     port: 35678
     protocol: ''
@@ -455,59 +267,39 @@ proxies:
     type: hysteria
     up: '100'
     auth-str: dongtaiwang.com
-  - name: "\U0001F1F9\U0001F1EDTH_23|1.7MB/s"
-    password: wJEDdr08
-    port: 42000
-    server: 102.129.139.224
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: 55 Mbps
+    name: "\U0001F1FA\U0001F1F8US_3|655KB/s"
+    port: 25673
+    protocol: udp
+    server: 137.175.82.41
     skip-cert-verify: true
-    type: socks5
-    username: 6ymFhLgB
-  - client-fingerprint: edge
-    name: "\U0001F1ED\U0001F1F0HK_1|4.4MB/s"
-    network: ws
-    port: 2083
-    server: www.shopify.com
+    sni: bing.com
+    type: hysteria
+    up: 11 Mbps
+  - name: "\U0001F1F7\U0001F1F4RO_6|876KB/s"
+    port: 9002
+    server: 193.176.84.20
+    skip-cert-verify: true
+    sni: www.bing.com
     tls: true
-    type: vless
-    udp: true
-    uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-    ws-opts:
-      headers:
-        Host: v2-eh2.pages.dev
-        User-Agent: >-
-          Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
-          like Gecko) Chrome/59.0.3071.115 Safari/537.36
-      path: /
-    xudp: true
-    servername: v2-eh2.pages.dev
-  - name: "\U0001F1EF\U0001F1F5JP_2|567KB/s"
-    password: EGJDy5Kg
-    port: 42000
-    server: 103.248.150.50
+    type: http
+  - name: "\U0001F1F7\U0001F1F4RO_7|1.8MB/s"
+    port: 9002
+    server: 193.176.84.35
     skip-cert-verify: true
-    type: socks5
-    username: paZFN3JA
-  - name: "\U0001F1F9\U0001F1EDTH_24|868KB/s"
-    password: ao3W5ZML
-    port: 42000
-    server: 168.222.8.66
+    sni: www.bing.com
+    tls: true
+    type: http
+  - name: "\U0001F1F7\U0001F1F4RO_8|936KB/s"
+    port: 9002
+    server: 193.176.84.25
     skip-cert-verify: true
-    type: socks5
-    username: JPjarpW3
-  - name: "\U0001F1F9\U0001F1EDTH_25|2.7MB/s"
-    password: VAwyJQX0iKMJiyCw5UVK9wGH
-    port: 42000
-    server: 103.14.164.126
-    skip-cert-verify: true
-    type: socks5
-    username: route164JIa2CBPxfy
-  - name: "\U0001F1FB\U0001F1F3VN_2|2.3MB/s"
-    password: 480w0Yy4
-    port: 62000
-    server: 221.133.22.195
-    skip-cert-verify: true
-    type: socks5
-    username: KUs4xRXd
+    sni: www.bing.com
+    tls: true
+    type: http
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
