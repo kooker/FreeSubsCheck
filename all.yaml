@@ -1,85 +1,35 @@
 proxies:
-    - alterId: "0"
-      cipher: auto
-      name: "\U0001F1F2\U0001F1FDMX_1|1.3MB/s"
-      network: tcp
-      packet-encoding: xudp
-      port: 1270
-      server: 151.242.20.8
-      servername: xmfhlpy.com
+    - name: "\U0001F1FA\U0001F1F8US_1|1.0MB/s"
+      password: 75bPoRcB
+      port: 62000
+      server: 216.132.114.27
       skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-      xudp: true
-    - name: "\U0001F1E7\U0001F1E6BA_1|1.2MB/s|P002-260618"
-      password: None
-      port: 9443
-      server: 185.164.35.16
-      skip-cert-verify: true
-      sub_tag: P002-260618
-      tls: true
-      type: http
-      udp: true
-      x-toolall-mihomo: true
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: "20"
-      name: "\U0001F1FA\U0001F1F8US_1|908KB/s"
-      port: 35678
-      server: 204.202.24.21
-      skip-cert-verify: true
-      type: hysteria
-      udp: true
-      up: "20"
-      x-toolall-mihomo: true
-    - alpn:
-        - h3
-      auth-str: dongtaiwang.com
-      down: 20 Mbps
-      name: "\U0001F1FA\U0001F1F8US_2|684KB/s"
-      port: 35678
-      protocol: udp
-      server: 204.202.24.21
-      skip-cert-verify: true
-      sni: www.bing.com
-      type: hysteria
-      udp: true
-      up: 20 Mbps
-    - name: "\U0001F1E7\U0001F1EABE_1|1.5MB/s"
-      port: 443
-      server: 146.70.123.98
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E9\U0001F1EADE_1|1.1MB/s"
-      password: None
-      port: 443
-      server: 149.36.50.1
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1E9\U0001F1EADE_2|1.4MB/s"
+      type: socks5
+      username: JzufiJ62
+    - name: "\U0001F1F9\U0001F1EDTH_1|855KB/s"
+      password: YlRoWvE0dL_cUqS94wPeKnA4
+      port: 62000
+      server: 87.84.49.140
+      skip-cert-verify: false
+      type: socks5
+      username: ks878449260d
+    - name: "\U0001F1EF\U0001F1F5JP_1|945KB/s"
+      password: EGJDy5Kg
+      port: 42000
+      server: 103.248.150.50
+      skip-cert-verify: false
+      type: socks5
+      username: paZFN3JA
+    - name: "\U0001F1EF\U0001F1F5JP_2|1.0MB/s"
+      password: EGJDy5Kg
+      port: 42000
+      server: 103.248.150.66
+      skip-cert-verify: false
+      type: socks5
+      username: paZFN3JA
+    - name: "\U0001F1F3\U0001F1F1NL_1|1.6MB/s"
       port: 9002
-      server: 158.173.154.5
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1EC\U0001F1E7GB_1|1.1MB/s"
-      port: 443
-      server: 212.102.63.31
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_1|872KB/s"
-      port: 443
-      server: 149.36.51.129
+      server: 84.17.47.125
       skip-cert-verify: true
       tls: true
       type: http
@@ -87,22 +37,15 @@ proxies:
     - name: "\U0001F1F3\U0001F1F1NL_2|908KB/s"
       password: None
       port: 9002
-      server: 84.17.47.149
+      server: 84.17.47.123
       skip-cert-verify: true
       tls: true
       type: http
       udp: true
-    - name: "\U0001F1F3\U0001F1F1NL_3|842KB/s"
-      port: 9002
-      server: 84.17.47.124
-      skip-cert-verify: true
-      tls: true
-      type: http
-      udp: true
-    - name: "\U0001F1F7\U0001F1F4RO_1|1.3MB/s"
+    - name: "\U0001F1F3\U0001F1F1NL_3|1.4MB/s"
       password: None
       port: 9002
-      server: 193.176.84.24
+      server: 84.17.47.148
       skip-cert-verify: true
       tls: true
       type: http
