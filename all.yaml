@@ -1,27 +1,412 @@
 proxies:
-    - alpn:
-        - h3
-      auth_str: dongtaiwang.com
-      down: "20"
-      name: "\U0001F1FA\U0001F1F8US_1|676KB/s"
-      obfs: ""
-      port: "35678"
-      protocol: ""
-      server: 204.202.24.22
+    - cipher: aes-256-gcm
+      name: "\U0001F1E7\U0001F1F7BR_1|1.1MB/s"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: "19999"
+      server: 151.244.213.9
+      type: ss
+      udp: true
+    - cipher: aes-256-gcm
+      name: "\U0001F1E7\U0001F1F7BR_2|1.3MB/s"
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: "19999"
+      server: 151.244.213.27
+      type: ss
+      udp: true
+    - name: "\U0001F1EF\U0001F1F5JP_1|2.4MB/s"
+      password: ""
+      port: "443"
+      server: 18.182.134.122
       skip-cert-verify: true
-      sni: ""
-      type: hysteria
-      up: "20"
-    - alpn:
-        - h3
-      auth_str: dongtaiwang.com
-      down: "20"
-      name: "\U0001F1FA\U0001F1F8US_2|1.1MB/s"
-      obfs: ""
-      port: "35678"
-      protocol: ""
-      server: 204.202.24.21
+      tls: true
+      type: http
+      username: ""
+    - alterId: 0
+      cipher: auto
+      name: "\U0001F1E9\U0001F1EADE_1|695KB/s"
+      network: tcp
+      port: 1270
+      server: 82.153.62.44
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+      xudp: true
+    - name: "\U0001F1E9\U0001F1EADE_2|1.3MB/s"
+      password: ""
+      port: "9002"
+      server: 158.173.154.2
       skip-cert-verify: true
-      sni: ""
-      type: hysteria
-      up: "20"
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_3|1.1MB/s"
+      password: ""
+      port: "9002"
+      server: 158.173.154.1
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_4|1.1MB/s"
+      password: ""
+      port: "9002"
+      server: 158.173.154.4
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_5|787KB/s"
+      password: ""
+      port: "9002"
+      server: 158.173.154.5
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1E9\U0001F1EADE_6|1.5MB/s"
+      password: None
+      port: "9002"
+      server: 158.173.154.4
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_1|1.1MB/s"
+      password: ""
+      port: "23856"
+      server: 51.159.225.196
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_2|724KB/s"
+      password: None
+      port: "23856"
+      server: 51.159.225.196
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_3|1.2MB/s"
+      password: "null"
+      port: "23856"
+      server: 51.159.225.196
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1EB\U0001F1F7FR_1|1.5MB/s"
+      password: ""
+      port: "443"
+      server: 82.66.235.221
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_4|1.1MB/s"
+      password: "null"
+      port: "443"
+      server: 103.97.88.154
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_5|1.2MB/s"
+      password: "null"
+      port: "9002"
+      server: 84.17.47.125
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_6|1.2MB/s"
+      password: None
+      port: "9002"
+      server: 84.17.47.149
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_7|1.2MB/s"
+      password: "null"
+      port: "9002"
+      server: 84.17.47.148
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_8|967KB/s"
+      password: None
+      port: "9002"
+      server: 84.17.47.123
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_9|617KB/s"
+      password: ""
+      port: "9002"
+      server: 84.17.47.123
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_10|1.0MB/s"
+      password: "null"
+      port: "9002"
+      server: 84.17.47.147
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_11|1.3MB/s"
+      password: "null"
+      port: "9002"
+      server: 84.17.47.146
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_12|1.2MB/s"
+      password: ""
+      port: "9002"
+      server: 84.17.47.150
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_13|552KB/s"
+      password: "null"
+      port: "9002"
+      server: 84.17.47.150
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F3\U0001F1F1NL_14|1.6MB/s"
+      password: None
+      port: "9002"
+      server: 84.17.47.125
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_15|1.5MB/s"
+      password: ""
+      port: "9002"
+      server: 84.17.47.146
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F3\U0001F1F1NL_16|889KB/s"
+      password: ""
+      port: "9002"
+      server: 84.17.47.126
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_1|643KB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.37
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_2|1.7MB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.16
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_3|823KB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.26
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_4|1.5MB/s"
+      password: None
+      port: "9002"
+      server: 193.176.84.31
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_5|581KB/s"
+      password: "null"
+      port: "9002"
+      server: 193.176.84.19
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F7\U0001F1F4RO_6|1.2MB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.27
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_7|1.7MB/s"
+      password: None
+      port: "9002"
+      server: 193.176.84.38
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_8|536KB/s"
+      password: "null"
+      port: "9002"
+      server: 193.176.84.38
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F7\U0001F1F4RO_9|1.3MB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.30
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_10|659KB/s"
+      password: "null"
+      port: "9002"
+      server: 193.176.84.30
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F7\U0001F1F4RO_11|1.8MB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.39
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_12|1.1MB/s"
+      password: "null"
+      port: "9002"
+      server: 193.176.84.36
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F7\U0001F1F4RO_13|1.2MB/s"
+      password: None
+      port: "9002"
+      server: 193.176.84.26
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_14|1.7MB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.31
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_15|910KB/s"
+      password: None
+      port: "9002"
+      server: 193.176.84.20
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_16|2.0MB/s"
+      password: None
+      port: "9002"
+      server: 193.176.84.21
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_17|2.0MB/s"
+      password: None
+      port: "9002"
+      server: 193.176.84.36
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_18|1.8MB/s"
+      password: None
+      port: "9002"
+      server: 193.176.84.16
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_19|1.8MB/s"
+      password: None
+      port: "9002"
+      server: 193.176.84.17
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_20|2.1MB/s"
+      password: ""
+      port: "9002"
+      server: 193.176.84.38
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F7\U0001F1F4RO_21|679KB/s"
+      password: "null"
+      port: "9002"
+      server: 193.176.84.32
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F7\U0001F1F4RO_22|1.1MB/s"
+      password: "null"
+      port: "9002"
+      server: 193.176.84.17
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: "null"
+    - name: "\U0001F1F7\U0001F1F4RO_23|1.8MB/s"
+      password: None
+      port: "9002"
+      server: 193.176.84.40
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1F8\U0001F1ECSG_1|829KB/s"
+      password: ""
+      port: "443"
+      server: 185.250.38.135
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
+    - name: "\U0001F1FA\U0001F1F8US_1|630KB/s"
+      password: ""
+      port: "443"
+      server: 172.64.68.89
+      skip-cert-verify: true
+      tls: true
+      type: http
+      username: ""
