@@ -1,236 +1,34 @@
 proxies:
-  - cipher: aes-256-gcm
-    name: "\U0001F1E7\U0001F1F7BR_1|743KB/s"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 151.244.213.9
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: "\U0001F1E7\U0001F1F7BR_2|1003KB/s"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 151.244.213.27
-    type: ss
-    udp: true
-  - name: "\U0001F1EF\U0001F1F5JP_1|1.7MB/s"
-    password: ''
-    port: 443
-    server: 18.182.134.122
+  - alpn:
+      - h3
+    auth_str: dongtaiwang.com
+    down: '20'
+    name: "\U0001F1FA\U0001F1F8US_1|676KB/s"
+    obfs: ''
+    port: 35678
+    protocol: ''
+    server: 204.202.24.22
     skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - cipher: aes-256-gcm
-    name: "\U0001F1E7\U0001F1F7BR_3|704KB/s"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 151.244.213.45
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: "\U0001F1E7\U0001F1F7BR_4|846KB/s"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 151.244.213.54
-    type: ss
-    udp: true
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1E7\U0001F1F7BR_5|1.0MB/s"
-    network: tcp
-    port: 1270
-    server: 151.244.213.53
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1E7\U0001F1F7BR_6|676KB/s"
-    network: tcp
-    port: 11371
-    server: 151.244.213.6
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
-  - cipher: aes-256-gcm
-    name: "\U0001F1E9\U0001F1EADE_1|1.1MB/s"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 82.153.62.145
-    type: ss
-    udp: true
-  - alterId: 0
-    cipher: auto
-    name: "\U0001F1E9\U0001F1EADE_2|1.2MB/s"
-    network: tcp
-    port: 1270
-    server: 82.153.62.44
-    skip-cert-verify: false
-    tls: true
-    type: vmess
-    udp: true
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    xudp: true
-    servername: xmfhlpy.com
-  - name: "\U0001F1E9\U0001F1EADE_3|931KB/s"
-    password: ''
-    port: 443
-    server: 159.69.94.125
+    sni: ''
+    type: hysteria
+    up: '20'
+    disable-sni: true
+    auth-str: dongtaiwang.com
+  - alpn:
+      - h3
+    auth_str: dongtaiwang.com
+    down: '20'
+    name: "\U0001F1FA\U0001F1F8US_2|1.1MB/s"
+    obfs: ''
+    port: 35678
+    protocol: ''
+    server: 204.202.24.21
     skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1E9\U0001F1EADE_4|1.9MB/s"
-    password: None
-    port: 443
-    server: 193.233.75.115
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1E9\U0001F1EADE_5|1.0MB/s"
-    password: ''
-    port: 9002
-    server: 158.173.154.4
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1E9\U0001F1EADE_6|1.0MB/s"
-    password: ''
-    port: 9002
-    server: 158.173.154.5
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F3\U0001F1F1NL_1|746KB/s"
-    password: None
-    port: 23856
-    server: 51.159.225.196
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1EB\U0001F1F7FR_1|575KB/s"
-    password: ''
-    port: 443
-    server: 82.66.235.221
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F3\U0001F1F1NL_2|643KB/s"
-    password: ''
-    port: 9002
-    server: 84.17.47.125
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F3\U0001F1F1NL_3|1.1MB/s"
-    password: ''
-    port: 9002
-    server: 84.17.47.150
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F3\U0001F1F1NL_4|614KB/s"
-    password: None
-    port: 9002
-    server: 84.17.47.125
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F7\U0001F1F4RO_1|542KB/s"
-    password: 'null'
-    port: 9002
-    server: 193.176.84.23
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: 'null'
-  - name: "\U0001F1F7\U0001F1F4RO_2|632KB/s"
-    password: 'null'
-    port: 9002
-    server: 193.176.84.38
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: 'null'
-  - name: "\U0001F1F7\U0001F1F4RO_3|1.1MB/s"
-    password: None
-    port: 9002
-    server: 193.176.84.21
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F7\U0001F1F4RO_4|1.4MB/s"
-    password: None
-    port: 9002
-    server: 193.176.84.16
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F7\U0001F1F4RO_5|759KB/s"
-    password: ''
-    port: 9002
-    server: 193.176.84.29
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F7\U0001F1F4RO_6|1.3MB/s"
-    password: ''
-    port: 9002
-    server: 193.176.84.23
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - name: "\U0001F1F8\U0001F1ECSG_1|565KB/s"
-    password: ''
-    port: 443
-    server: 154.26.138.248
-    skip-cert-verify: true
-    tls: true
-    type: http
-    username: ''
-  - client-fingerprint: random
-    flow: xtls-rprx-vision
-    name: "\U0001F1E7\U0001F1F7BR_7|1.0MB/s"
-    network: tcp
-    port: 52014
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: "d4b7e8c1a9f2b3e5"
-    server: 151.244.213.7
-    tls: true
-    type: vless
-    udp: true
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    xudp: true
-    servername: cloudflare.com
-  - cipher: 2022-blake3-chacha20-poly1305
-    name: "\U0001F1E9\U0001F1EADE_7|2.1MB/s"
-    password: QZ3CXqhkg4R9gPFkT/NRXEJOBR3UgF9y/o0ZYZH3ul0=
-    port: 443
-    server: 52.215.204.80
-    type: ss
-    udp: true
+    sni: ''
+    type: hysteria
+    up: '20'
+    disable-sni: true
+    auth-str: dongtaiwang.com
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
