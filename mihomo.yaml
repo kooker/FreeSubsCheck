@@ -1,46 +1,23 @@
 proxies:
-  - alpn:
-      - h3
-    auth_str: dongtaiwang.com
-    down: '100'
-    name: "\U0001F1FA\U0001F1F8US_1|571KB/s"
-    obfs: ''
-    port: 35678
-    protocol: ''
-    server: 204.202.24.20
-    skip-cert-verify: true
-    sni: ''
-    type: hysteria
-    up: '100'
-    disable-sni: true
-    auth-str: dongtaiwang.com
-  - alpn:
-      - h3
-    auth_str: dongtaiwang.com
-    down: '20'
-    name: "\U0001F1FA\U0001F1F8US_2|615KB/s"
-    obfs: ''
-    port: 35678
-    protocol: ''
-    server: 204.202.24.21
-    skip-cert-verify: true
-    sni: ''
-    type: hysteria
-    up: '20'
-    disable-sni: true
-    auth-str: dongtaiwang.com
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1F8\U0001F1ECSG_1|3.9MB/s"
-    obfs: salamander
-    obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
-    password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
+  - client-fingerprint: chrome
+    encryption: none
+    name: "\U0001F1FA\U0001F1F8US_1|2.8MB/s"
+    network: ws
     port: 443
-    server: 66.42.62.253
-    skip-cert-verify: true
-    sni: www.cloudflare.com
-    type: hysteria2
-    up: ''
+    server: imaginary-warren.video-streams.org
+    tls: true
+    type: vless
+    udp: true
+    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+    ws-opts:
+      headers:
+        Host: imaginary-warren.video-streams.org
+        User-Agent: >-
+          Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+          Chrome/41.0.2272.101 Safari/537.36
+      path: /ws
+    xudp: true
+    servername: imaginary-warren.video-streams.org
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
