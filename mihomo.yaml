@@ -1,20 +1,46 @@
 proxies:
-  - cipher: aes-256-gcm
-    country: "\U0001F1EE\U0001F1F7IR"
-    delay: 2128
-    name: "\U0001F1E7\U0001F1F7BR_1|1.5MB/s"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 151.244.213.45
-    type: ss
-  - cipher: aes-256-gcm
-    country: "\U0001F1EE\U0001F1F7 IR"
-    delay: 2129
-    name: "\U0001F1E7\U0001F1F7BR_2|1.5MB/s"
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 151.244.213.9
-    type: ss
+  - alpn:
+      - h3
+    auth_str: dongtaiwang.com
+    down: '100'
+    name: "\U0001F1FA\U0001F1F8US_1|571KB/s"
+    obfs: ''
+    port: 35678
+    protocol: ''
+    server: 204.202.24.20
+    skip-cert-verify: true
+    sni: ''
+    type: hysteria
+    up: '100'
+    disable-sni: true
+    auth-str: dongtaiwang.com
+  - alpn:
+      - h3
+    auth_str: dongtaiwang.com
+    down: '20'
+    name: "\U0001F1FA\U0001F1F8US_2|615KB/s"
+    obfs: ''
+    port: 35678
+    protocol: ''
+    server: 204.202.24.21
+    skip-cert-verify: true
+    sni: ''
+    type: hysteria
+    up: '20'
+    disable-sni: true
+    auth-str: dongtaiwang.com
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1F8\U0001F1ECSG_1|3.9MB/s"
+    obfs: salamander
+    obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
+    password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
+    port: 443
+    server: 66.42.62.253
+    skip-cert-verify: true
+    sni: www.cloudflare.com
+    type: hysteria2
+    up: ''
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
