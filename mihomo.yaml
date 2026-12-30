@@ -1,29 +1,43 @@
 proxies:
-  - name: "\U0001F1FB\U0001F1F3VN_1|1.9MB/s"
-    password: 480w0Yy4
-    port: 62000
-    server: 221.133.22.195
-    skip-cert-verify: true
-    type: socks5
-    username: KUs4xRXd
-  - client-fingerprint: chrome
-    name: "\U0001F1EB\U0001F1EEFI_1|862KB/s"
-    network: tcp
-    port: 9443
-    server: s.vnexjet.ir
-    tls: true
+  - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+    http-opts:
+      headers:
+        Host:
+          - tgju.org
+      method: GET
+      path:
+        - /api/v1/stream
+    name: "\U0001F1E9\U0001F1EADE_1|711KB/s"
+    network: http
+    port: 80
+    server: grs2.camellora1.ir
     type: vless
     udp: true
-    uuid: VnexVpn
-    xudp: true
-    servername: s.vnexjet.ir
-  - name: "\U0001F1F9\U0001F1EDTH_1|2.9MB/s"
-    password: VAwyJQX0iKMJiyCw5UVK9wGH
-    port: 42000
-    server: 103.14.164.202
+    uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1EE\U0001F1F9IT_1|1.4MB/s"
+    obfs: salamander
+    obfs-password: 38db7215428a2328ac66f512b3782c7d
+    password: 28b48446ccb714a831ed40b9dbd845e9
+    port: 52446
+    server: 172.238.225.199
     skip-cert-verify: true
-    type: socks5
-    username: route164JIa2CBPxfy
+    sni: api.push.apple.com
+    type: hysteria2
+    up: ''
+  - down: ''
+    fingerprint: ''
+    name: "\U0001F1F3\U0001F1F1NL_1|1.5MB/s"
+    obfs: salamander
+    obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+    port: 47751
+    server: 172.239.238.54
+    skip-cert-verify: true
+    sni: api.push.apple.com
+    type: hysteria2
+    up: ''
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
