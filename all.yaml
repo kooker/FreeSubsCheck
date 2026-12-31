@@ -1,40 +1,56 @@
 proxies:
+    - cipher: chacha20-ietf-poly1305
+      name: "\U0001F1F3\U0001F1F1NL_1|2.6MB/s"
+      password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+      port: "443"
+      server: a-3f5364904830.cuivert.ir
+      type: ss
+      udp: true
+    - client-fingerprint: firefox
+      encryption: none
+      flow: xtls-rprx-vision
+      name: "\U0001F1F5\U0001F1F1PL_1|981KB/s"
+      network: tcp
+      port: "443"
+      reality-opts:
+        public-key: 0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA
+        short-id: 58b281371fb21d07
+      server: 177.202.71.170
+      servername: plcdn-a1.msemse.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: 06285b43-b428-4512-9e49-715154406d4a
+      xudp: true
     - alpn:
         - h3
-      auth_str: dongtaiwang.com
-      down: "55"
-      name: "\U0001F1FA\U0001F1F8US_1|680KB/s"
-      obfs: ""
-      port: "25671"
-      protocol: ""
-      server: 137.175.82.41
-      skip-cert-verify: true
-      sni: bing.com
-      type: hysteria
-      up: "11"
-    - alpn:
-        - h3
-      auth_str: dongtaiwang.com
+      auth_str: github.com/Alvin9999-newpac/fanqiang
       down: "20"
-      name: "\U0001F1FA\U0001F1F8US_2|1.2MB/s"
+      name: "\U0001F1EB\U0001F1F7FR_1|903KB/s"
       obfs: ""
-      port: "35678"
+      port: "55668"
       protocol: ""
-      server: 204.202.24.22
+      server: 195.154.44.227
       skip-cert-verify: true
       sni: ""
       type: hysteria
       up: "20"
     - alpn:
-        - h3
-      auth_str: dongtaiwang.com
-      down: "20"
-      name: "\U0001F1FA\U0001F1F8US_3|807KB/s"
-      obfs: ""
-      port: "35678"
-      protocol: ""
-      server: 204.202.24.21
-      skip-cert-verify: true
-      sni: ""
-      type: hysteria
-      up: "20"
+        - h2
+        - http/1.1
+      client-fingerprint: firefox
+      name: "\U0001F1F7\U0001F1F4RO_1|1.1MB/s"
+      network: ws
+      port: "443"
+      server: 82.148.239.211
+      servername: de10-ru.node.aleque-cdn.net
+      tls: true
+      type: vless
+      udp: true
+      uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+      ws-opts:
+        headers:
+            Host: de10-ru.node.aleque-cdn.net
+            User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; SM-G532M Build/MMB29T; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/55.0.2883.91 Mobile Safari/537.36
+        path: /entry/aleque/de10
+      xudp: true
