@@ -1,43 +1,48 @@
 proxies:
-  - encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-    http-opts:
-      headers:
-        Host:
-          - tgju.org
-      method: GET
-      path:
-        - /api/v1/stream
-    name: "\U0001F1E9\U0001F1EADE_1|711KB/s"
-    network: http
-    port: 80
-    server: grs2.camellora1.ir
-    type: vless
-    udp: true
-    uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1EE\U0001F1F9IT_1|1.4MB/s"
-    obfs: salamander
-    obfs-password: 38db7215428a2328ac66f512b3782c7d
-    password: 28b48446ccb714a831ed40b9dbd845e9
-    port: 52446
-    server: 172.238.225.199
+  - alpn:
+      - h3
+    auth_str: dongtaiwang.com
+    down: '55'
+    name: "\U0001F1FA\U0001F1F8US_1|680KB/s"
+    obfs: ''
+    port: 25671
+    protocol: ''
+    server: 137.175.82.41
     skip-cert-verify: true
-    sni: api.push.apple.com
-    type: hysteria2
-    up: ''
-  - down: ''
-    fingerprint: ''
-    name: "\U0001F1F3\U0001F1F1NL_1|1.5MB/s"
-    obfs: salamander
-    obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
-    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-    port: 47751
-    server: 172.239.238.54
+    sni: bing.com
+    type: hysteria
+    up: '11'
+    auth-str: dongtaiwang.com
+  - alpn:
+      - h3
+    auth_str: dongtaiwang.com
+    down: '20'
+    name: "\U0001F1FA\U0001F1F8US_2|1.2MB/s"
+    obfs: ''
+    port: 35678
+    protocol: ''
+    server: 204.202.24.22
     skip-cert-verify: true
-    sni: api.push.apple.com
-    type: hysteria2
-    up: ''
+    sni: ''
+    type: hysteria
+    up: '20'
+    disable-sni: true
+    auth-str: dongtaiwang.com
+  - alpn:
+      - h3
+    auth_str: dongtaiwang.com
+    down: '20'
+    name: "\U0001F1FA\U0001F1F8US_3|807KB/s"
+    obfs: ''
+    port: 35678
+    protocol: ''
+    server: 204.202.24.21
+    skip-cert-verify: true
+    sni: ''
+    type: hysteria
+    up: '20'
+    disable-sni: true
+    auth-str: dongtaiwang.com
 proxy-groups:
   - name: "\U0001F680 节点选择"
     type: select
