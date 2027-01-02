@@ -1,9 +1,17 @@
 proxies:
-    - name: "\U0001F1F9\U0001F1FCTW_1|2.2MB/s"
-      password: exaxgqkKkd0TAMrCxeonWg==
-      port: 1443
-      server: twmoon1-cdn-route.couldflare-cdn.com
-      tls: true
-      type: http
-      udp: true
-      username: mrwdfNTD8M79LCukCieldrqZWqs=
+    - auth: 62850eab-7d07-4bba-a589-59a2007d67c9
+      name: ❓Other_1|1.5MB/s
+      password: 62850eab-7d07-4bba-a589-59a2007d67c9
+      port: 8443
+      server: 141.0.187.113
+      skip-cert-verify: true
+      sni: speedtestmark.com
+      type: hysteria2
+    - auth: 641cef13-b3da-41c3-addf-7785073a8cc3
+      name: "\U0001F1F1\U0001F1FBLV_1|1.6MB/s"
+      password: 641cef13-b3da-41c3-addf-7785073a8cc3
+      port: 8443
+      server: 31.76.104.171
+      skip-cert-verify: true
+      sni: speedtestmark.com
+      type: hysteria2
